@@ -1,6 +1,3 @@
-Unity Security Guidelines
--------------------------
-
 ### What is Unity?
 
 The Unity is a service-based software platform to process and analyze science data. Unity will provide a framework to bring together existing capabilities into a single solution. Data Scientists and SDS Engineers supporting R&A projects or Flight projects will use Unity to configure & deploy a SDS to support their project needs.
