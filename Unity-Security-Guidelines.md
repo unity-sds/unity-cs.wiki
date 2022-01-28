@@ -28,11 +28,11 @@ Also, it is important to use mechanisms such as authentication and authorization
 
 3.	The https protocol should be used in all the communications (both human-to-app communications and app-to-app communications).
 
-4.	OAuth 2.0 industry standard (RFC6749) should be used for the authorization (authorization is the process of verifying what specific applications, files, and data a user has access to).
+4.	OAuth 2.0 industry standard ([RFC6749](https://datatracker.ietf.org/doc/html/rfc6749)) should be used for the authorization (authorization is the process of verifying what specific applications, files, and data a user has access to).
 
-5.	OpenID Connect industry standard (https://openid.net/specs/openid-connect-core-1_0.html) should be used by the Unity services for authentication (authentication is the process of verifying who someone is).
+5.	OpenID Connect industry standard ([OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)) should be used by the Unity services for authentication (authentication is the process of verifying who someone is).
 
-6.	JSON Web Tokens (JWT) should be used for the token-based authentication. JWT are an open, industry standard (RFC 7519) method for representing claims securely between two parties.
+6.	JSON Web Tokens (JWT) should be used for the token-based authentication. JWT are an open, industry standard ([RFC7519](https://datatracker.ietf.org/doc/html/rfc7519)) method for representing claims securely between two parties.
 
 7.	AWS Security Groups and Access Control Lists (ACL) should be used to limit access to resources/services. Only the authorized consumers should be able access resources/services.
 
