@@ -52,6 +52,8 @@ Auth 2.0 Grants Supported by Amazon Cognito	When to use	References and Descripti
 
 #### Authorization Code Grant
 
+This sections explains the Authorization Code Grant, that can be used to authorize human-to-machine requests (Human-to-App requests).
+
 ![Authorization Code Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/auth-code-grant.png)
 
 1. A client tries to access a protected URL and sends an HTTP GET request to https://AUTH_DOMAIN/oauth2/authorize, where AUTH_DOMAIN represents the user pool’s configured domain.
@@ -67,6 +69,8 @@ Please see the Authorization Code Grant section in the following link for a deta
 https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
 
 #### Client Credentials Grant
+
+This sections explains the Client Credentials Grant, that can be used to authorize machine-to-machine requests (App-to-App requests).
 
 ![Client Credentials Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/client-credentials-grant.png)
 
