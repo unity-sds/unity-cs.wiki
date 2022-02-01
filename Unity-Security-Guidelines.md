@@ -36,7 +36,7 @@ Also, it is important to use mechanisms such as authentication and authorization
 
 7. AWS Security Groups and Access Control Lists (ACL) should be used to limit access to resources/services. Only the authorized consumers should be able access resources/services.
 
-8. The Open Web Application Security Project ([OWASP](https://owasp.org)) security guidelines should be followed wherever possible.
+8. The Open Web Application Security Project ([OWASP](https://owasp.org)) security guidelines should be followed, wherever possible.
 
 
 
