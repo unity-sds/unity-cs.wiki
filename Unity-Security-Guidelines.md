@@ -50,7 +50,7 @@ Auth 2.0 Grants Supported by Amazon Cognito	When to use	References and Descripti
 | Client Credentials Grant   | To authorize machine-to-machine requests (App-to-App requests) </br></br> Note: Assuming all the Unity Services are hosted on AWS Cloud, it is sufficient to use AWS Security Groups and ACLs to control access (for the scope of the prototype). However, the Client Credentials Grant can be used to add an additional layer of security, wherever applicable. | Please see the Client credentials grant section in the following links. </br></br><br/><br/> https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ </br></br> https://dzone.com/articles/the-right-flow-for-the-job-which-oauth-20-flow-sho |
 | Implicit Grant   | <span style="color:red">_**Do not use. The Implicit Grant is deprecated.**_</span> |  https://pragmaticwebsecurity.com/articles/oauthoidc/from-implicit-to-pkce.html#:~:text=Summary,we%20no%20longer%20need%20today). |
 
-**Authorization Code Grant**
+#### Authorization Code Grant
 </br>
 ![Authorization Code Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/auth-code-grant.png)
 </br>
@@ -67,7 +67,7 @@ The Unity Service Endpoint will be protected by the Amazon API Gateway as explai
 Please see the Authorization Code Grant section in the following link for a detailed explanation.
 https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
 
-**Client Credentials Grant**
+#### Client Credentials Grant
 </br>
 ![Client Credentials Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/client-credentials-grant.png)
 </br>
@@ -83,7 +83,7 @@ Please see the Client Credentials Grant section in the following link for a deta
 https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
 
 
-### User Authorization
+#### User Authorization
 
 For the scope of the Unity prototype, users will be assigned to Amazon Cognito Groups and a group level authorization will be provided. The JWT tokens will contain the list of Cognito users associated with a given user. Some sample user groups (Viewer and Admin) are shown below with an example of a decoded JWT token content issued by Amazon Cognito.
 
