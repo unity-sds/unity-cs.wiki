@@ -62,6 +62,8 @@ Auth 2.0 Grants Supported by Amazon Cognito	When to use	References and Descripti
 5. The exchange occurs by submitting a POST request to https://AUTH_DOMAIN/oauth2/token (the user pool tokens are never exposed to the end user/web browser. Only the Unity Application receives the user pool tokens). 
 6. The the user pool tokens received by the Unity Application is passed as a request header alone with the request to the Unity Service Endpoint. The Unity Service Endpoint responses with data.
 
+The Unity Service Endpoint will be protected by the Amazon API Gateway as explained in the Amazon API Gateway section below.
+
 Please see the Authorization Code Grant section in the following link for a detailed explanation.
 https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
 
@@ -70,9 +72,14 @@ https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth
 ![Client Credentials Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/client-credentials-grant.png)
 </br>
 
+1. A Unity App Client makes a POST request to https://AUTH_DOMAIN/oauth2/token.
+2. The Amazon Cognito authorization server returns a JSON object with a valid user pool access token.
+3. The Unity App Client uses that access token to make requests to an associated Unity Service Endpoint.
+4. The Unity Service Endpoint validates the received token and, if everything checks out, executes the request from the app.
 
+The Unity Service Endpoint will be protected by the Amazon API Gateway as explained in the Amazon API Gateway section below.
 
-Please see the Authorization Code Grant section in the following link for a detailed explanation.
+Please see the Client Credentials Grant section in the following link for a detailed explanation.
 https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
 
 
