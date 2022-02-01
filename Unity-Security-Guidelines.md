@@ -55,10 +55,26 @@ Auth 2.0 Grants Supported by Amazon Cognito	When to use	References and Descripti
 ![Authorization Code Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/auth-code-grant.png)
 </br>
 
+1. A client tries to access a protected URL and sends an HTTP GET request to https://AUTH_DOMAIN/oauth2/authorize, where AUTH_DOMAIN represents the user pool’s configured domain.
+2. The end user is redirected to the login page. 
+3. The end user enters credentials on the relevant login page (this can be JPL LDAP login, Earthdata Login or Google login etc.). 
+4. After the user credentials are verified, the user is redirected to a redirect URL. This redirect also sets a code query parameter that specifies the authorization code that was issued to the user by Amazon Cognito. The Unity Application that’s hosted at the redirect URL can then extract the authorization code from the query parameters and exchange it for user pool tokens. 
+5. The exchange occurs by submitting a POST request to https://AUTH_DOMAIN/oauth2/token (the user pool tokens are never exposed to the end user/web browser. Only the Unity Application receives the user pool tokens). 
+6. The the user pool tokens received by the Unity Application is passed as a request header alone with the request to the Unity Service Endpoint. The Unity Service Endpoint responses with data.
+
+Please see the Authorization Code Grant section in the following link for a detailed explanation.
+https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
+
 **Client Credentials Grant**
 </br>
 ![Client Credentials Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/client-credentials-grant.png)
 </br>
+
+
+
+Please see the Authorization Code Grant section in the following link for a detailed explanation.
+https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
+
 
 For the scope of the Unity prototype, users will be assigned to Amazon Cognito Groups and a group level authorization will be provided. The JWT tokens will contain the list of Cognito users associated with a given user. Some sample user groups (Viewer and Admin) are shown below with an example of a decoded JWT token content issued by Amazon Cognito.
 
