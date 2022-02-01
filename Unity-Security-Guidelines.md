@@ -56,7 +56,7 @@ Auth 2.0 Grants Supported by Amazon Cognito	When to use	References and Descripti
 </br>
 
 1. A client tries to access a protected URL and sends an HTTP GET request to https://AUTH_DOMAIN/oauth2/authorize, where AUTH_DOMAIN represents the user pool’s configured domain.
-2. The end user is redirected to the login page. 
+2. The end user is redirected to the login page (The login page is presented to the user, if the user is not already logged-in. Otherwise, it skips the step 3 below). 
 3. The end user enters credentials on the relevant login page (this can be JPL LDAP login, Earthdata Login or Google login etc.). 
 4. After the user credentials are verified, the user is redirected to a redirect URL. This redirect also sets a code query parameter that specifies the authorization code that was issued to the user by Amazon Cognito. The Unity Application that’s hosted at the redirect URL can then extract the authorization code from the query parameters and exchange it for user pool tokens. 
 5. The exchange occurs by submitting a POST request to https://AUTH_DOMAIN/oauth2/token (the user pool tokens are never exposed to the end user/web browser. Only the Unity Application receives the user pool tokens). 
