@@ -72,7 +72,7 @@ https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth
 ![Client Credentials Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/client-credentials-grant.png)
 </br>
 
-1. A Unity App Client makes a POST request to https://AUTH_DOMAIN/oauth2/token.
+1. A Unity App Client makes a POST request to https://AUTH_DOMAIN/oauth2/token. In order to indicate that the app is authorized to make the request, the Authorization header for this request is set as “Basic BASE64(CLIENT_ID:CLIENT_SECRET)“, where BASE64(CLIENT_ID:CLIENT_SECRET) is the base64 representation of the app client ID and app client secret, concatenated with a colon. The client secret should be obtained from the **AWS Secrets Manager**.
 2. The Amazon Cognito authorization server returns a JSON object with a valid user pool access token.
 3. The Unity App Client uses that access token to make requests to an associated Unity Service Endpoint.
 4. The Unity Service Endpoint validates the received token and, if everything checks out, executes the request from the app.
@@ -131,6 +131,15 @@ The Amazon API Gateway will be integrated with Amazon Cognito as follows.
 
 ![Cognito with API-Gateway](https://github.com/unity-sds/unity-cs-security/blob/main/images/cognito-with-API-gateway.png)
 
+1. A Unity App Client makes a request to get an access token from Amazon Cognito. When a Unity Ap Client is making a request, the client secret should be obtained from the **AWS Secrets Manager**.
+2. The Unity App Client receives an access token.
+3. The Unity App Client invoke an API with the access token.
+4. The Amazon API Gateway sends the access token to Amazon Cognito to validate the token.
+5. The Amazon Cognito validates the access token and sends the token validity to the Amazon API Gateway.
+6a. If the access token is valid, then the Amazon API Gateway validates the OAuth2 scope with the target Unity Service Endpoint.
+6b. If the access token is invalid, then the Amazon API Gateway returns a 403 (Forbidden) response to the client.
+7. If the OAuth2 scope is valid, then the Unity Service Endpoint responses with  results.
+8. The response is passed to the Unity App Client with status 200 (success) and results (if applicable).
 
 ### Supported Identity Providers
 
