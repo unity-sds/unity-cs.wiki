@@ -51,9 +51,8 @@ Auth 2.0 Grants Supported by Amazon Cognito	When to use	References and Descripti
 | Implicit Grant   | <span style="color:red">_**Do not use. The Implicit Grant is deprecated.**_</span> |  https://pragmaticwebsecurity.com/articles/oauthoidc/from-implicit-to-pkce.html#:~:text=Summary,we%20no%20longer%20need%20today). |
 
 #### Authorization Code Grant
-</br>
+
 ![Authorization Code Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/auth-code-grant.png)
-</br>
 
 1. A client tries to access a protected URL and sends an HTTP GET request to https://AUTH_DOMAIN/oauth2/authorize, where AUTH_DOMAIN represents the user pool’s configured domain.
 2. The end user is redirected to the login page (The login page is presented to the user, if the user is not already logged-in. Otherwise, it skips the step 3 below). 
@@ -68,9 +67,8 @@ Please see the Authorization Code Grant section in the following link for a deta
 https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ 
 
 #### Client Credentials Grant
-</br>
+
 ![Client Credentials Grant Image](https://raw.githubusercontent.com/unity-sds/unity-cs-security/main/images/client-credentials-grant.png)
-</br>
 
 1. A Unity App Client makes a POST request to https://AUTH_DOMAIN/oauth2/token. In order to indicate that the app is authorized to make the request, the Authorization header for this request is set as “Basic BASE64(CLIENT_ID:CLIENT_SECRET)“, where BASE64(CLIENT_ID:CLIENT_SECRET) is the base64 representation of the app client ID and app client secret, concatenated with a colon. The client secret should be obtained from the **AWS Secrets Manager**.
 2. The Amazon Cognito authorization server returns a JSON object with a valid user pool access token.
