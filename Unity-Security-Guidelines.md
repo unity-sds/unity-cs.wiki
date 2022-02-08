@@ -44,7 +44,6 @@ Also, it is important to use mechanisms such as authentication and authorization
 
 Amazon Cognito on AWS will be used as a user identity service. With Amazon Cognito, the Unity users can sign-in through multiple NASA specific identity providers such as JPL LDAP, Earthdata Login, and also through social identity providers such as Google, Facebook, and Amazon. Amazon Cognito provides following OAuth 2.0 grants. But only the Authorization Code Grant and the Client Credentials Grant should be used in the Unity services. The Implicit Grant should not be used in Unity services and it is deprecated now.
 
-Auth 2.0 Grants Supported by Amazon Cognito	When to use	References and Description of OAuth 2.0 Flows
 
 | Auth 2.0 Grants Supported by Amazon Cognito      | When to Use | References and Description of OAuth 2.0 Flows |
 | ----------- | ----------- | ----------- |
