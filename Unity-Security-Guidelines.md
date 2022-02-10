@@ -179,14 +179,14 @@ In addition to that, the following social identity providers can be easily integ
 
 Regardless of the authentication and authorization mechanisms, and infrastructure security, an application can be vulnerable to cyber security attacks due to un-secure coding practices. It is recommended to follow, below secure coding guidelines to ensure the application-level security.
 
-NASA Engineering Network - Secure Coding Best Practices
-[https://nen.nasa.gov/web/coding/links]
+NASA Engineering Network - Secure Coding Best Practices:
+https://nen.nasa.gov/web/coding/links
 
-NASA Engineering Network – Secure Coding Tutorials
-[https://nen.nasa.gov/web/coding/tutorials]
+NASA Engineering Network – Secure Coding Tutorials:
+https://nen.nasa.gov/web/coding/tutorials
 
-NASA Engineering Network – Top NASA CWEs (Common Weakness Enumeration)
-[https://nen.nasa.gov/web/coding/nasacwes]
+NASA Engineering Network – Top NASA CWEs (Common Weakness Enumeration):
+https://nen.nasa.gov/web/coding/nasacwes
 
 In addition to the above guidelines, it is recommended to use static code scanning tools as IDE plugins or as a part of the build process, to identify security vulnerabilities in the source code as soon as possible.
 
