@@ -38,6 +38,10 @@ Also, it is important to use mechanisms such as authentication and authorization
 
 8. The Open Web Application Security Project ([OWASP](https://owasp.org)) security guidelines should be followed, wherever possible.
 
+9. For Single Page applications (E.g.: Angular, ReactJS), Authorization Code Flow with the PKCE (Proof Key for Code Exchange [RFC7636](https://datatracker.ietf.org/doc/html/rfc7636)) should be used instead of the deprecated Implicit Grant.
+
+10. If developing Javascript based Single Page Applications, store access tokens out of reach of JavaScript in the browser. You could store them in a server side session, or in secure, HttpOnly cookies.
+
 
 
 ### Authorization and Authorization Mechanisms
