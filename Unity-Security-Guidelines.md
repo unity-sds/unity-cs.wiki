@@ -49,7 +49,7 @@ Amazon Cognito on AWS will be used as a user identity service. With Amazon Cogni
 | ----------- | ----------- | ----------- |
 | Authorization Code Grant   | To authorize human-to-machine requests (Human-to-App requests) | Please see the Authorization code grant section in the following links. <br/><br/> https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ <br/><br/> https://dzone.com/articles/the-right-flow-for-the-job-which-oauth-20-flow-sho |
 | Client Credentials Grant   | To authorize machine-to-machine requests (App-to-App requests) </br></br> Note: Assuming all the Unity Services are hosted on AWS Cloud, it is sufficient to use AWS Security Groups and ACLs to control access (for the scope of the prototype). However, the Client Credentials Grant can be used to add an additional layer of security, wherever applicable. | Please see the Client credentials grant section in the following links. </br></br><br/><br/> https://aws.amazon.com/blogs/mobile/understanding-amazon-cognito-user-pool-oauth-2-0-grants/ </br></br> https://dzone.com/articles/the-right-flow-for-the-job-which-oauth-20-flow-sho |
-| Implicit Grant   | <span style="color:red">_**Do not use. The Implicit Grant is deprecated.**_</span> |  https://pragmaticwebsecurity.com/articles/oauthoidc/from-implicit-to-pkce.html#:~:text=Summary,we%20no%20longer%20need%20today). |
+| Implicit Grant   | <span style="color:red">_**Do not use. The Implicit Grant is deprecated. For Single Page applications (E.g.: Angular, ReactJS), Authorization Code Flow with the PKCE (Proof Key for Code Exchange) should be used instead of the deprecated Implicit Grant.**_</span> |  https://pragmaticwebsecurity.com/articles/oauthoidc/from-implicit-to-pkce.html#:~:text=Summary,we%20no%20longer%20need%20today). |
 
 #### Authorization Code Grant
 
@@ -63,6 +63,14 @@ This sections explains the Authorization Code Grant, that can be used to authori
 4. After the user credentials are verified, the user is redirected to a redirect URL. This redirect also sets a code query parameter that specifies the authorization code that was issued to the user by Amazon Cognito. The Unity Application that’s hosted at the redirect URL can then extract the authorization code from the query parameters and exchange it for user pool tokens. 
 5. The exchange occurs by submitting a POST request to https://AUTH_DOMAIN/oauth2/token (the user pool tokens are never exposed to the end user/web browser. Only the Unity Application receives the user pool tokens). 
 6. The the user pool tokens received by the Unity Application is passed as a request header alone with the request to the Unity Service Endpoint. The Unity Service Endpoint responses with data.
+
+
+**For Single Page applications (E.g.: Angular, ReactJS), Authorization Code Flow with the PKCE (Proof Key for Code Exchange) should be used instead of the deprecated Implicit Grant.**
+
+Please read following articles on Authorization Code Flow (with PKCE).
+* https://blog.postman.com/pkce-oauth-how-to/
+* https://www.oauth.com/oauth2-servers/pkce/
+* https://datatracker.ietf.org/doc/html/rfc7636
 
 The Unity Service Endpoint will be protected by the Amazon API Gateway as explained in the Amazon API Gateway section below.
 
