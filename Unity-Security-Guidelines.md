@@ -40,7 +40,7 @@ Also, it is important to use mechanisms such as authentication and authorization
 
 9. For Single Page applications (E.g.: Angular, ReactJS), Authorization Code Flow with the PKCE (Proof Key for Code Exchange, [RFC7636](https://datatracker.ietf.org/doc/html/rfc7636)) should be used instead of the deprecated Implicit Grant.
 
-10. If developing Javascript based Single Page Applications, store access tokens out of reach of JavaScript in the browser. You could store them in a server side session, or in secure, HttpOnly cookies.
+10. If developing Javascript based Single Page Applications, store access tokens out of reach of JavaScript in the browser. You could store them in a server side session, or in secure, [HttpOnly cookies](https://owasp.org/www-community/HttpOnly).
 
 
 
