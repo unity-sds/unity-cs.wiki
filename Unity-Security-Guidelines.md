@@ -198,7 +198,7 @@ In addition to the above guidelines, it is recommended to use static code scanni
 
 ### Screenshots of UI Integration and Sign-in
 
-1) A user accesses the URL of hySDS UI and clicks on the login button.
+1) A user accesses the URL of HySDS UI and clicks on the login button.
 
 ![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/before-login.png)
 
@@ -231,5 +231,7 @@ In addition to the above guidelines, it is recommended to use static code scanni
 ![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/value-from-secured-api.png)
 
 
-7)
+7) Also, when another application wants to access above secured endpoint (app-to-app/machine-to-machine authentication), the OAuth 2.0 Client Credential Grant can be used. A basic flask application was developed as a consumer for the  above mock of Mozart job count endpoint. The following screenshot shows the Swagger-UI of this consume application. And this consumer can access the secured API as follows by using the Client Credential Grant.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/app-to-app-auth.png)
 
