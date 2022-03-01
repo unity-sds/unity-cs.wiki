@@ -194,11 +194,11 @@ In addition to the above guidelines, it is recommended to use static code scanni
 
 A basic example with few Unity SPS components integrated with authentication was developed as follows as a reference implementation.
 
-* **HySDS UI **- A copy of the HySDS UI code was obtained and authentication was enabled with Auth 2.0 Authorization Code Grant with PKCE (Proof Key for Code Exchange)
+* **HySDS UI** - A copy of the HySDS UI code was obtained and authentication was enabled with Auth 2.0 Authorization Code Grant with PKCE (Proof Key for Code Exchange)
 
 * **Secured RESTful API** - A basic Flask application with a REST endpoint was developed to return a single value (job count) that will be consumed by the HySDS UI. The Flask application was secured with an API Gateway and to consume this value, the HySDS UI should use an access token obtained from Cognito.
 
-* **REST API Consumer** - Another Flask application was developed as a consumer of the secured Flask application. This consumer application was developed to demonstrate the Auth 2.0 Client Credential Grant that will be used for app-to-app (machine-to-machine) authtntication.
+* **REST API Consumer** - Another Flask application was developed as a consumer of the secured Flask application. This consumer application was developed to demonstrate the Auth 2.0 Client Credential Grant that will be used for app-to-app (machine-to-machine) authentication.
 
 ### Screenshots of UI Integration and Sign-in
 
@@ -241,4 +241,14 @@ A basic example with few Unity SPS components integrated with authentication was
 
 
 ### Links to Reference Implementations in Github
+
+
+HySDS UI - authentication with Auth 2.0 Authorization Code Grant with PKCE (Proof Key for Code Exchange)
+https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_ui_auth
+
+Secured RESTful API - protected with API Gateway
+https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_mozart_mock
+
+REST API Consumer - authentication with Auth 2.0 Client Credential Grant for app-to-app (machine-to-machine) communication.
+https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_mozart_mock_consumer
 
