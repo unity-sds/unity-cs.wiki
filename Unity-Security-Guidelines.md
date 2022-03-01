@@ -197,4 +197,39 @@ In addition to the above guidelines, it is recommended to use static code scanni
 <Place holder. To be included by 03/01/2022>
 
 ### Screenshots of UI Integration and Sign-in
-<Place holder. To be included by 03/01/2022>
+
+1) A user accesses the URL of hySDS UI and clicks on the login button.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/before-login.png)
+
+
+2) The user is redirected to the Amazon Cognito login prompt (this UI can be improved with a banner etc.). The user enters the user name and password of the prepared login method.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/cognito-login-prompt.png)
+
+
+3) The user is redirected back to the HySDS UI. 
+* The HySDS UI executes OAuth 2.0 Authorization Code Grant with PKCE (Proof Key for Code Exchange) and obtains 3 tokens (access token, ID token and refresh token). 
+* The HySDS UI will be displayed to the user, if the user is authenticated AND if the the user belongs to the Unity_Viewer group or Unity_Admin group (Groups are retrieved by decoding the access token). 
+* The email address of the user is shown in the top-right corner of the page
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/after-login.png)
+
+
+4) If the user does not belong to Unity_Viewer group or Unity_Admin group, then the following message will be displayed.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/unaothorized-access.png)
+
+
+5) Also, there is a mock endpoint (a basic Flask application) deployed to represent a single Mozart REST API endpoint. This endpoint returns the job_count and it is protected by an API Gateway (REST Gateway) integrated with Cognito. When someone tries to access this endpoint, it shows an "Unauthorized" message as follows.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/secured-api.png)
+
+
+6) The HySDS passes the previously obtained access token to above secured endpoint as Authorization header (Bearer access_token_string) and successfully retrieves the job count (Total : 432 value) as shown below. For the purpose of this exercise and for simplicity, only one endpoint was integrated. However this can consider as an end-to-end thin slice of the authentication process.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/value-from-secured-api.png)
+
+
+7)
+
