@@ -248,7 +248,9 @@ https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_ui_a
 
 Secured RESTful API - protected with API Gateway
 https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_mozart_mock
+https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/aws-api-gateway-rest 
 
 REST API Consumer - authentication with Auth 2.0 Client Credential Grant for app-to-app (machine-to-machine) communication.
 https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_mozart_mock_consumer
+
 
