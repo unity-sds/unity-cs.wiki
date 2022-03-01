@@ -190,11 +190,15 @@ https://nen.nasa.gov/web/coding/nasacwes
 
 In addition to the above guidelines, it is recommended to use static code scanning tools as IDE plugins or as a part of the build process, to identify security vulnerabilities in the source code as soon as possible.
 
-### Basic Example with Some U-SPS Components Integrated
-<Place holder. To be included by 03/01/2022>
+## Basic Example with Some U-SPS Components Integrated
 
-### Link to a Reference Implementation in Github
-<Place holder. To be included by 03/01/2022>
+A basic example with few Unity SPS components integrated with authentication was developed as follows as a reference implementation.
+
+* **HySDS UI **- A copy of the HySDS UI code was obtained and authentication was enabled with Auth 2.0 Authorization Code Grant with PKCE (Proof Key for Code Exchange)
+
+* **Secured RESTful API** - A basic Flask application with a REST endpoint was developed to return a single value (job count) that will be consumed by the HySDS UI. The Flask application was secured with an API Gateway and to consume this value, the HySDS UI should use an access token obtained from Cognito.
+
+* **REST API Consumer** - Another Flask application was developed as a consumer of the secured Flask application. This consumer application was developed to demonstrate the Auth 2.0 Client Credential Grant that will be used for app-to-app (machine-to-machine) authtntication.
 
 ### Screenshots of UI Integration and Sign-in
 
@@ -234,4 +238,7 @@ In addition to the above guidelines, it is recommended to use static code scanni
 7) Also, when another application wants to access above secured endpoint (app-to-app/machine-to-machine authentication), the OAuth 2.0 Client Credential Grant can be used. A basic flask application was developed as a consumer for the  above mock of Mozart job count endpoint. The following screenshot shows the Swagger-UI of this consume application. And this consumer can access the secured API as follows by using the Client Credential Grant.
 
 ![](https://github.com/unity-sds/unity-cs-security/blob/main/images/prototypes/app-to-app-auth.png)
+
+
+### Links to Reference Implementations in Github
 
