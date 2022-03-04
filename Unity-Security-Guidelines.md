@@ -244,7 +244,7 @@ A basic example with few Unity SPS components integrated with authentication was
 
 
 HySDS UI - authentication with Auth 2.0 Authorization Code Grant with PKCE (Proof Key for Code Exchange)
-https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_ui_auth
+https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_ui_with_auth
 
 Secured RESTful API - protected with API Gateway
 https://github.com/unity-sds/unity-cs-security/tree/main/code-samples/hysds_mozart_mock
