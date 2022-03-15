@@ -52,3 +52,17 @@ c.Authenticator.admin_users = {'awstestuser777'}
 c.Authenticator.allowed_users = {'awstestuser777', 'awstestuser888'}
 
 ```
+
+10. Start the JupyterHub as follows.
+
+```
+jupyterhub -f jupyterhub_config.py --ip=localhost
+```
+
+11. Access the URL http://localhost:8000 (the HTTPS can be enabled as explained in https://www.pugetsystems.com/labs/hpc/Note-Self-Signed-SSL-Certificate-for-local-JupyterHub-1749/ )
+
+12. Click on the button **Login with Unity Common Services**.
+
+13. Enter user credentials for a preferred identity provider (E.g.: JPL LDAP, Cognito User Pool) and sign-in.
+
+14. This will create a JupyterLab environment for the logged-in user as follows.
