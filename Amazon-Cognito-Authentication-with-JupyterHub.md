@@ -1,3 +1,5 @@
+# Integrating Amazon Cognito Authentication with JupyterHub
+
 Amazon Cognito Authentication can be integrated with JupyterHub as follows.
 
 1. Install `JupyterHub` as explained in https://jupyterhub.readthedocs.io/en/stable/quickstart.html.
@@ -73,3 +75,12 @@ jupyterhub -f jupyterhub_config.py --ip=localhost
 14. This will create a JupyterLab environment for the logged-in user as follows.
 
 ![](https://github.com/unity-sds/unity-cs-security/blob/main/images/jupyterhub/JupyterHub-JupyterLab-Env.png)
+
+
+15. If it is required to reuse the tokens obtained as a result of above process to call an external RESTful API through a Jupyter Notebook, it is possible to implement an Authenticator as explained in the following page.
+https://oauthenticator.readthedocs.io/en/latest/writing-an-oauthenticator.html 
+
+16. The `access_token` stored in the above step can be used to call a secured RESTful API from the Jupyter Notebook (by adding the `access_token` as the `Authorization` header. This is a human-to-api authentication scenario. 
+
+17. To implement an api-to-api use case, the OAuth2.0 Client Credential flow based approach used in the following code sample can be used.
+https://github.com/unity-sds/unity-cs-security/blob/main/code_samples/hysds_mozart_mock_consumer/app.py 
