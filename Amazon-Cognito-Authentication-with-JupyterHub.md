@@ -12,4 +12,13 @@ Amazon Cognito Authentication can be integrated with JupyterHub as follows.
 ```
 pip3 install dockerspawner
 ```
-6. 
+
+6. Pull the `jupyterhub/singleuser:latest` docker image as follows.
+```
+docker pull jupyterhub/singleuser:latest
+```
+
+7. Generate JupyterHub configurations as follows.
+```
+jupyterhub --generate-config
+```
