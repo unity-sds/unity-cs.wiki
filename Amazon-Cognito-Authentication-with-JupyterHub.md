@@ -18,7 +18,37 @@ pip3 install dockerspawner
 docker pull jupyterhub/singleuser:latest
 ```
 
-7. Generate JupyterHub configurations as follows.
+7. Generate JupyterHub configurations as follows. This will create a file named `jupyterhub_config.py`.
 ```
 jupyterhub --generate-config
+```
+
+8. Open the `jupyterhub_config.py` file.
+
+9. Add or modify the following configurations in `jupyterhub_config.py` file.
+```
+# This should match with the IP address of the host machine
+c.JupyterHub.hub_ip = '192.168.0.102'
+
+c.JupyterHub.spawner_class = 'dockerspawner.DockerSpawner'
+c.DockerSpawner.image = 'jupyterhub/singleuser:latest'
+
+from oauthenticator.generic import GenericOAuthenticator
+c.JupyterHub.authenticator_class = GenericOAuthenticator
+c.OAuthenticator.oauth_callback_url = "http://localhost:8000/hub/oauth_callback"
+c.OAuthenticator.client_id = "<ADD COGNITO CLIENT ID HERE>"
+c.OAuthenticator.client_secret = "<ADD COGNITO CLIENT SECRET HERE>"
+
+c.GenericOAuthenticator.login_service = "Unity Common Services"
+c.GenericOAuthenticator.username_key = "username"
+c.GenericOAuthenticator.authorize_url = "https://unity-cs-sample-user-pool.auth.us-east-2.amazoncognito.com/oauth2/authorize"
+c.GenericOAuthenticator.token_url = "https://unity-cs-sample-user-pool.auth.us-east-2.amazoncognito.com/oauth2/token"
+c.GenericOAuthenticator.userdata_url = "https://unity-cs-sample-user-pool.auth.us-east-2.amazoncognito.com/oauth2/userInfo"
+
+# Add list of admin users (additional users can be added through the JupyterHub UI)
+c.Authenticator.admin_users = {'awstestuser777'}
+
+# Add list of allowed users (additional users can be added through the JupyterHub UI)
+c.Authenticator.allowed_users = {'awstestuser777', 'awstestuser888'}
+
 ```
