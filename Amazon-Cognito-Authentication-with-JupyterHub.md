@@ -63,6 +63,13 @@ jupyterhub -f jupyterhub_config.py --ip=localhost
 
 12. Click on the button **Login with Unity Common Services**.
 
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/jupyterhub/JupyterHub-Home-Page.png)
+
+
 13. Enter user credentials for a preferred identity provider (E.g.: JPL LDAP, Cognito User Pool) and sign-in.
 
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/jupyterhub/JupyterHub-Cognito-Login-Screen.png)
+
 14. This will create a JupyterLab environment for the logged-in user as follows.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/images/jupyterhub/JupyterHub-JupyterLab-Env.png)
