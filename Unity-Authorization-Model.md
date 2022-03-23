@@ -21,3 +21,8 @@ The below diagram shows how the above logical example would be structured in AWS
 # AWS Implementation View (AWS Cognito Users & Groups):
 <img width="1146" alt="Screen Shot 2022-03-22 at 9 52 14 PM" src="https://user-images.githubusercontent.com/47542238/159626493-44a6a71d-25ab-47d5-ad26-b1dbf46b1721.png">
 
+# Authorization Flow
+The below diagram shows two possible scenarios where a user's access is controlled via authorizations.
+Depending on the feasibility of integrating authorization checks/logic into the application itself, it may be necessary to intercept the user requests, and determine accessibility outside of application, in a reverse proxy that intercepts requests:
+<img width="816" alt="Screen Shot 2022-03-22 at 10 08 54 PM" src="https://user-images.githubusercontent.com/47542238/159628294-d31d8c02-5b39-4a04-9884-f61ec33628b9.png">
+
