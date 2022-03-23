@@ -9,7 +9,7 @@ The Unity authorization capabilities will be controlled by a system where :
    * (Alternatively, we may explore the possibility of somehow storing this mapping centrally)
 * **Applications** use a User’s role(s) to determine what the User is allowed to do (or not do).
 
-Below is a diagram that illustrates the logical relationships between a small set of users, roles, and permissions.
+Below is a diagram that illustrates the logical relationships between an example set of users, roles, and permissions.
 
 # Logical View:
 <img width="1098" alt="Screen Shot 2022-03-22 at 9 49 57 PM" src="https://user-images.githubusercontent.com/47542238/159626271-6ddfd0ba-1fe5-4453-995b-549aa7a63329.png">
