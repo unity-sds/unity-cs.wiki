@@ -1,4 +1,4 @@
-We are leaning towards a system where :
+The Unity authorization capabilities will be controlled by a system where :
 * There are **Users** (e.g. identities in one or more of: EDL, JPL LDAP, Google, etc..)
 * Once a User is **authenticated**, they are considered to be authenticated for the entire Unity system.
 * There are **roles**, that control **authorization** to various Unity resources.
