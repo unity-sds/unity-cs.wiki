@@ -22,24 +22,24 @@ Next copy any kubernetes yaml scripts you already have into the templates direct
 
 This should give us a working Chart. So let's test a few things.
 ```console
-helm lint .
+foo@bar:~$ helm lint .
 ```
 
 Should return no errors other than a missing icon.
-```
-helm template mychart . 
+```console
+foo@bar:~$ helm template mychart . 
 ```
 
 Should output all the kubernetes manifests to the console. If it fails, run it with the –debug flag and check at where the output fails.
 
 If the above works then the next step is to try and deploy the chart to your kubernetes cluster.
-```
-helm install mychart .
+```console
+foo@bar:~$ helm install mychart .
 ```
 
 If the helm chart deploys properly you should be able to see it and its information in the list output:
-```
-helm list
+```console
+foo@bar:~$ helm list
 ```
 
 The status should say deployed.
@@ -48,19 +48,19 @@ The status should say deployed.
 As you continue to make changes you can then either upgrade the chart, or uninstall and reinstall. Sometimes depending on the change, a reinstall is mandatory.
 
 If you upgrade:
-```
-helm upgrade mychart .
+```console
+foo@bar:~$ helm upgrade mychart .
 ```
 
 And then rerun 
-```
-helm list
+```console
+foo@bar:~$ helm list
 ```
 You should see it is now at revision 2.
 
 To uninstall run:
-```
-helm uninstall mychart
+```console
+foo@bar:~$ helm uninstall mychart
 ```
 
 # Extending with a Template
