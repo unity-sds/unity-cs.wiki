@@ -63,6 +63,8 @@ To uninstall run:
 foo@bar:~$ helm uninstall mychart
 ```
 
+If there are no more changes required to make your Kubernetes code run, then you can [publish this to the Unity Helm repository](https://github.com/unity-sds/unity-cs/wiki/Publishing-to-the-Unity-Helm-Catalog) to allow us to deploy it in the Unity platform. If you need to make your code dynamic to accept various variables, then continue on down to the next section
+
 # Extending with a Template
 Coming Soon.
 
