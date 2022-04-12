@@ -13,7 +13,7 @@ Welcome to the Unity Common Services wiki!
 
 [Building a Helm Chart for Kubernetes](https://github.com/unity-sds/unity-cs/wiki/Creating-a-Helm-Chart-to-deploy-Kubernetes-Components)
 
-[Publishing to the Unity Helm Catalog]()
+[Publishing to the Unity Helm Catalog](https://github.com/unity-sds/unity-cs/wiki/Publishing-to-the-Unity-Helm-Catalog)
 
 COMING SOON:  Deployment Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
 
