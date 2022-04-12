@@ -21,7 +21,7 @@ Firstly we should give the chart a sensible name, so edit chart.yaml and update 
 Next copy any kubernetes yaml scripts you already have into the templates directory.
 
 This should give us a working Chart. So let's test a few things.
-```
+```bash
 helm lint .
 ```
 
