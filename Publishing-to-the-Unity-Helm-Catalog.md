@@ -15,7 +15,7 @@ Once this PR has been approved it will then trigger a build of the chart reposit
 For verification you should then see your chart available on in the index.yaml file here: https://github.com/unity-sds/unity-helm-repository/blob/gh-pages/index.yaml
 
 Then entry should look something like the following:
-```
+```json
  sps:
   - apiVersion: v2
     appVersion: 0.1.0
