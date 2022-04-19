@@ -2,9 +2,9 @@
 https://helm.sh/docs/intro/install/
 
 # Create a chart from a template
-
+```console
 helm create mychart
-
+```
 # The Absolute Basics
 If you already have a working Kubernetes deployment, lets try and deploy it with no extra templating.
 ## Chart Layout
