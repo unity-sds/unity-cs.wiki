@@ -45,3 +45,18 @@ https://cognito-idp.<AWS_REGION>.amazonaws.com/
 ```bash
 aws cognito-idp initiate-auth --region us-east-2 --auth-flow USER_PASSWORD_AUTH --client-id <CLIENT_ID> --auth-parameters USERNAME=<USER_NAME>,PASSWORD=<USER_PASSWORD>
 ```
+
+## Results
+
+The both of above approaches will return a response similar the following response with a `access_token`, `id_token` and a `refresh_token` for the given user.
+
+```json
+
+"AuthenticationResult": {
+        "AccessToken": "eyJsdhjdsjjkkjkjhjk.........",
+        "ExpiresIn": 3600,
+        "TokenType": "Bearer",
+        "RefreshToken": "eyJjwdwd............",
+        "IdToken": "eyGhjwm....."
+}
+```
