@@ -19,5 +19,6 @@ COMING SOON:  Build Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
 # Deployment
  * [Deployment Infrastructure](https://github.com/unity-sds/unity-cs/wiki/Deployment-Infrastructure)
 
-COMING SOON:  Deployment Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
+ * [unity-cs-infra Deployment Documentation](https://github.com/unity-sds/unity-cs-infra#readme)
+
 
