@@ -13,14 +13,35 @@ The following approaches can be used to get JWT tokens in command line, for a us
    * The username and password of the user
    * The ClientId of the related App Client configured 
 
+Replace <CLIENT_ID>, <USER_NAME> and the <PASSWORD> with correct values.
+
 `auth.json`
 ```json
 {
    "AuthParameters" : {
-      "USERNAME" : "tempuser",
-      "PASSWORD" : "TempPassword^1"
+      "USERNAME" : "<USER_NAME>",
+      "PASSWORD" : "<PASSWORD>"
    },
    "AuthFlow" : "USER_PASSWORD_AUTH",
-   "ClientId" : "27pg890k87o2nhd6p8puashvs1"
+   "ClientId" : "<CLIENT_ID>"
 }
+```
+
+2) Execute the curl command as follows (make sure to use the correct AWS Region instead of the <AWS_REGION> below.
+
+```bash
+curl -X POST --data @auth.json \
+-H 'X-Amz-Target: AWSCognitoIdentityProviderService.InitiateAuth' \
+-H 'Content-Type: application/x-amz-json-1.1' \
+https://cognito-idp.<AWS_REGION>.amazonaws.com/
+```
+
+## Approach 2: Using AWS Cli
+
+1) Make sure that the AWS Cli is installed in your local envrionment.
+
+2) Execute the following command (Replace <CLIENT_ID>, <USER_NAME> and <PASSWORD> with correct values).
+
+```bash
+aws cognito-idp initiate-auth --region us-east-2 --auth-flow USER_PASSWORD_AUTH --client-id <CLIENT_ID> --auth-parameters USERNAME=<USER_NAME>,PASSWORD=<PASSWORD>
 ```
