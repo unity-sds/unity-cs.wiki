@@ -1,5 +1,3 @@
-# How to Get Cognito JWT Tokens in Command Line
-
 The following approaches can be used to get JWT tokens in command line, for a user created in a Cognito User Pool.
 
 ## Prerequisites Related with the App Client Configured Under the Cognito User Pool
