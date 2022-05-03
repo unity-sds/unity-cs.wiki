@@ -17,9 +17,9 @@ Welcome to the Unity Common Services wiki!
 COMING SOON:  Build Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
 
 # Deployment
- * [Deployment Infrastructure](https://github.com/unity-sds/unity-cs/wiki/Deployment-Infrastructure)
+ * [User-Level Deployment Procedure](https://github.com/unity-sds/unity-cs/wiki/Deployment-Infrastructure)
 
- * [unity-cs-infra Deployment Documentation](https://github.com/unity-sds/unity-cs-infra#readme)
+ * [Deployment Infrastructure Integration](https://github.com/unity-sds/unity-cs-infra#readme)
 
 # Security
  * [Github Secrets](https://github.com/unity-sds/unity-cs/wiki/github-secrets)
