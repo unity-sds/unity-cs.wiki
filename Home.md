@@ -7,6 +7,10 @@ Welcome to the Unity Common Services wiki!
 
  * [Amazon Cognito Authentication with JupyterHub](https://github.com/unity-sds/unity-cs/wiki/Amazon-Cognito-Authentication-with-JupyterHub)
 
+ * [Github Secrets](https://github.com/unity-sds/unity-cs/wiki/github-secrets)
+
+ * [Terraform Cloud Variables](https://github.com/unity-sds/unity-cs/wiki/terraform-cloud-variables)
+
 # Building and Publishing Artifacts
  * [Build and Publish Infrasturcture](https://github.com/unity-sds/unity-cs/wiki/Build-and-Publish-Infrastructure)
 
@@ -20,9 +24,4 @@ COMING SOON:  Build Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
  * [User-Level Deployment Procedure](https://github.com/unity-sds/unity-cs/wiki/Deployment-Infrastructure)
 
  * [Deployment Infrastructure Integration](https://github.com/unity-sds/unity-cs-infra#readme)
-
-# Security
- * [Github Secrets](https://github.com/unity-sds/unity-cs/wiki/github-secrets)
-
- * [Terraform Cloud Variables](https://github.com/unity-sds/unity-cs/wiki/terraform-cloud-variables)
 
