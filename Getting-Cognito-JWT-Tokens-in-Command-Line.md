@@ -1,8 +1,11 @@
 The following approaches can be used to get JWT tokens in command line, for a user created in a Cognito User Pool.
 
 [Approach 1: Using Curl Command](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-1-using-curl-command)
+
 [Approach 2: Using AWS CLI](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-2-using-aws-cli)
+
 [Approach 3: Using Python Requests (in Jupyter Notebooks etc.)](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-3-using-python-requests-in-jupyter-notebooks-etc)
+
 [Approach 4: Using AWS SDK for Python - Boto3 (in Jupyter Notebooks etc.)](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-4-using-aws-sdk-for-python---boto3-in-jupyter-notebooks-etc)
 
 
