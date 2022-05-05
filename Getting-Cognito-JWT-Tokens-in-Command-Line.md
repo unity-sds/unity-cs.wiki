@@ -1,9 +1,16 @@
 The following approaches can be used to get JWT tokens in command line, for a user created in a Cognito User Pool.
 
+[Approach 1: Using Curl Command](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-1-using-curl-command)
+[Approach 2: Using AWS CLI](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-2-using-aws-cli)
+[Approach 3: Using Python Requests (in Jupyter Notebooks etc.)](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-3-using-python-requests-in-jupyter-notebooks-etc)
+[Approach 4: Using AWS SDK for Python - Boto3 (in Jupyter Notebooks etc.)](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line#approach-4-using-aws-sdk-for-python---boto3-in-jupyter-notebooks-etc)
+
+
 ## Prerequisites Related with the App Client Configured Under the Cognito User Pool
 
 * When creating an App Client under the Cognito User Pool, make sure to select the option: `"Don’t generate a client secret"` (this cannot be changed after creating the App Client).
 * Make sure that the `ALLOW_USER_PASSWORD_AUTH` option is enabled for this App Client.
+
 
 ## Approach 1: Using Curl Command
 
