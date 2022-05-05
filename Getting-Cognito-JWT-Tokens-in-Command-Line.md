@@ -7,11 +7,11 @@ The following approaches can be used to get JWT tokens in command line, for a us
 
 ## Approach 1: Using Curl Command
 
-1) Create a JSON file as follows called `auth.json` as follows with, 
+1) Create a JSON file called `auth.json` as follows with, 
    * The username and password of the user
-   * The ClientId of the related App Client configured 
+   * The ClientId of the related App Client configured in Cognito
 
-Replace `<CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with correct values.
+Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
 
 `auth.json`
 ```json
@@ -21,7 +21,7 @@ Replace `<CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with correct valu
       "PASSWORD" : "<USER_PASSWORD>"
    },
    "AuthFlow" : "USER_PASSWORD_AUTH",
-   "ClientId" : "<CLIENT_ID>"
+   "ClientId" : "<COGNITO_CLIENT_ID>"
 }
 ```
 
@@ -38,20 +38,20 @@ https://cognito-idp.<AWS_REGION>.amazonaws.com/
 
 1) Make sure that the AWS CLI is [installed](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and configured in your local environment.
 
-2) Execute the following command (Replace `<CLIENT_ID>`, `<USER_NAME>`, `<USER_PASSWORD>` and `<AWS_REGION>` with correct values).
+2) Execute the following command (Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>`, `<USER_PASSWORD>` and `<AWS_REGION>` with correct values).
 
 ```bash
-aws cognito-idp initiate-auth --region <AWS_REGION> --auth-flow USER_PASSWORD_AUTH --client-id <CLIENT_ID> --auth-parameters USERNAME=<USER_NAME>,PASSWORD=<USER_PASSWORD>
+aws cognito-idp initiate-auth --region <AWS_REGION> --auth-flow USER_PASSWORD_AUTH --client-id <COGNITO_CLIENT_ID> --auth-parameters USERNAME=<USER_NAME>,PASSWORD=<USER_PASSWORD>
 ```
 
 
 ## Approach 3: Using Python Requests (in Jupyter Notebooks etc.)
 
-1) Create a JSON file as follows called `auth.json` as follows with, 
+1) Create a JSON file called `auth.json` as follows with, 
    * The username and password of the user
    * The ClientId of the related App Client configured 
 
-Replace `<CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with correct values.
+Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
 
 `auth.json`
 ```json
@@ -61,7 +61,7 @@ Replace `<CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with correct valu
       "PASSWORD" : "<USER_PASSWORD>"
    },
    "AuthFlow" : "USER_PASSWORD_AUTH",
-   "ClientId" : "<CLIENT_ID>"
+   "ClientId" : "<COGNITO_CLIENT_ID>"
 }
 ```
 
@@ -73,7 +73,7 @@ Replace `<CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with correct valu
 import requests
 import json
 
-url     = 'https://cognito-idp.<REGION>.amazonaws.com'
+url     = 'https://cognito-idp.<AWS_REGION>.amazonaws.com'
 
 # Read auth.json file
 auth_file = open("auth.json")
@@ -91,11 +91,59 @@ res = requests.post(url, json=payload, headers=headers)
 # Print all tokens
 print(res.json())
 
-# Print only access token
+# Print access token
 access_token = res.json()['AuthenticationResult']['AccessToken']
 print(access_token)
 
 ```
+
+## Approach 4: Using AWS SDK for Python - Boto3 (in Jupyter Notebooks etc.)
+
+1) Create a JSON file called `auth_params.json` as follows with the username and password of the user.
+
+Replace `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
+
+`auth.json`
+```json
+{
+   "AuthParameters" : {
+      "USERNAME" : "<USER_NAME>",
+      "PASSWORD" : "<USER_PASSWORD>"
+   },
+   "AuthFlow" : "USER_PASSWORD_AUTH",
+   "ClientId" : "<COGNITO_CLIENT_ID>"
+}
+```
+
+2) If using a Jupyter Notebook, upload the above `auth_params.json` to Jupyter Notebook.
+
+3) Execute the following python code to get the token (Replace `<AWS_REGION>` and the `<COGNITO_CLIENT_ID>` with the correct values).
+
+```
+import boto3
+import json
+
+client = boto3.client('cognito-idp', region_name='<AWS_REGION>')
+
+# Read auth_params.json file
+auth_file = open("auth_params.json")
+auth_params = json.load(auth_file)
+
+# Get tokens from Cognito
+response = client.initiate_auth(
+    AuthFlow='USER_PASSWORD_AUTH',
+    AuthParameters=auth_params,
+    ClientId='<COGNITO_CLIENT_ID>'
+)
+
+# Print all tokens
+print(response)
+
+# Print access token
+access_token = response['AuthenticationResult']['AccessToken']
+print(access_token)
+```
+
 
 
 ## Results
