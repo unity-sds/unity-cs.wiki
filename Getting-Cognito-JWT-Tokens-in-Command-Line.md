@@ -103,15 +103,11 @@ print(access_token)
 
 Replace `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
 
-`auth.json`
+`auth_params.json`
 ```json
 {
-   "AuthParameters" : {
-      "USERNAME" : "<USER_NAME>",
-      "PASSWORD" : "<USER_PASSWORD>"
-   },
-   "AuthFlow" : "USER_PASSWORD_AUTH",
-   "ClientId" : "<COGNITO_CLIENT_ID>"
+    "USERNAME" : "<USER_NAME>",
+    "PASSWORD" : "<USER_PASSWORD>"
 }
 ```
 
@@ -119,7 +115,7 @@ Replace `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
 
 3) Execute the following python code to get the token (Replace `<AWS_REGION>` and the `<COGNITO_CLIENT_ID>` with the correct values).
 
-```
+```python
 import boto3
 import json
 
