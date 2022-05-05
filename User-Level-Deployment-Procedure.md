@@ -1,1 +1,1 @@
-This is information pertaining to the deployment infrastructure
+This is information pertaining to how end-users will perform deployments using the Unity system.
