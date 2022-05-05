@@ -11,7 +11,7 @@ The following approaches can be used to get JWT tokens in command line, for a us
    * The username and password of the user
    * The ClientId of the related App Client configured in Cognito
 
-Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
+   Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
 
 `auth.json`
 ```json
@@ -51,7 +51,7 @@ aws cognito-idp initiate-auth --region <AWS_REGION> --auth-flow USER_PASSWORD_AU
    * The username and password of the user
    * The ClientId of the related App Client configured 
 
-Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
+   Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
 
 `auth.json`
 ```json
@@ -99,9 +99,7 @@ print(access_token)
 
 ## Approach 4: Using AWS SDK for Python - Boto3 (in Jupyter Notebooks etc.)
 
-1) Create a JSON file called `auth_params.json` as follows with the username and password of the user.
-
-Replace `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
+1) Create a JSON file called `auth_params.json` as follows with the username and password of the user. (Replace `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values).
 
 `auth_params.json`
 ```json
