@@ -23,3 +23,5 @@ The below diagram shows the high-level use case:
 
 ## Human-to-UI Interaction.
 description coming soon..
+
+## Reverse Proxy Interaction.
