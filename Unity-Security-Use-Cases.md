@@ -11,8 +11,10 @@ For example, the "caller program" could be:
 *  etc..
 
 The below diagram shows the high-level use case:
-![Screen Shot 2022-05-12 at 10 26 04 AM](https://user-images.githubusercontent.com/47542238/168133524-ebc9a0b1-5eb4-4dff-ac53-7f470a53db2f.png)
+<img width="844" alt="Screen Shot 2022-05-12 at 11 58 04 AM" src="https://user-images.githubusercontent.com/47542238/168148739-f39a61df-71eb-41ee-86c8-11959ea4b852.png">
+
 TODO:  cleanup above diagram
+
 
 ## Human-to-UI Interaction.
 description coming soon..
