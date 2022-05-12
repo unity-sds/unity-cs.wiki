@@ -1,4 +1,5 @@
 Please use this page to determine which use case best applies to your particular security need.
+From this, you will be able to identify what technologies will be involved, and what adaptation code (if any) you will need to write.
 
 ## App-to-App (service-to-service) Interaction.
 In this case, there is a need to call/interact with one service endpoint, from another, in a non-human way.
