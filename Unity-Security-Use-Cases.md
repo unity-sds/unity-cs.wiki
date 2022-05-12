@@ -15,7 +15,8 @@ For example, the "caller program" could be:
 * Must implement endpoint call in program(s)
 
 The below diagram shows the high-level use case:
-<img width="980" alt="Screen Shot 2022-05-12 at 1 10 03 PM" src="https://user-images.githubusercontent.com/47542238/168159766-c38647d1-de53-4c93-87b4-78d371ccb888.png">
+<img width="942" alt="Screen Shot 2022-05-12 at 1 19 22 PM" src="https://user-images.githubusercontent.com/47542238/168161095-6539f61f-a8b0-423e-b9b0-9d1cf61f0352.png">
+
 
 
 TODO:  cleanup above diagram
