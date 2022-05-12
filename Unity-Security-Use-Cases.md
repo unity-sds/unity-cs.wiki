@@ -19,7 +19,6 @@ The below diagram shows the high-level use case:
 
 
 
-TODO:  cleanup above diagram
 
 
 ## Human-to-UI Interaction.
