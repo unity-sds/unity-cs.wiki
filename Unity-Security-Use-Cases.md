@@ -10,8 +10,13 @@ For example, the "caller program" could be:
 *  a **JavaScript API call** from a UI page,
 *  etc..
 
+**Service Area Implementation Requirements:**
+* Must implement token refresh API calls in code
+* Must implement endpoint call in program(s)
+
 The below diagram shows the high-level use case:
-<img width="844" alt="Screen Shot 2022-05-12 at 11 58 04 AM" src="https://user-images.githubusercontent.com/47542238/168148739-f39a61df-71eb-41ee-86c8-11959ea4b852.png">
+<img width="980" alt="Screen Shot 2022-05-12 at 1 10 03 PM" src="https://user-images.githubusercontent.com/47542238/168159766-c38647d1-de53-4c93-87b4-78d371ccb888.png">
+
 
 TODO:  cleanup above diagram
 
