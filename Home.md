@@ -1,10 +1,10 @@
-Welcome to the Unity Common Services wiki!
+Welcome to the **Unity Common Services** wiki!
 
-# Introduction
+# Getting Started
 Description coming soon...
 
-# Design and Architecture
-Description coming soon...
+# About Unity Common Services
+ * [Architecture](https://github.com/unity-sds/unity-cs/wiki/Architecture)
 
 # Security
  * [Unity Security Guidelines](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Guidelines)
