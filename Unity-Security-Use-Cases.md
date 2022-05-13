@@ -23,7 +23,7 @@ The below diagram shows the high-level use case:
 
 
 ## Human-to-UI Interaction.
-In this case, a human user is access a web page such as:
+In this case, a human user is accessing a web page such as:
 * HySDS UI
 * JupyterHub
 * or other web UI..
