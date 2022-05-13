@@ -31,7 +31,7 @@ In this case, a human user is accessing a web page such as:
 If the user doesn't already have a valid token, then they are required to log in via the Cognito login page, before accessing the target web page.
 
 **Service Area Implementation Requirements:**
-* Simple code (e.g. JavaScript) needs to be added on the web application that does a redirect to Cognito.
+* Simple code (e.g. JavaScript) needs to be added on the web application that does a redirect to Cognito. This code will also store the received tokens in the web browser.
 * In the case of JupyterHub, it already has built-in logic that does the redirection.
 <img width="784" alt="Screen Shot 2022-05-13 at 9 48 20 AM" src="https://user-images.githubusercontent.com/47542238/168330803-4d6977d7-814a-4efa-8be4-5aa3d5527010.png">
 
