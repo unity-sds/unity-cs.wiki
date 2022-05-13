@@ -1,5 +1,11 @@
 Welcome to the Unity Common Services wiki!
 
+# Introduction
+Description coming soon...
+
+# Design and Architecture
+Description coming soon...
+
 # Security
  * [Unity Security Guidelines](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Guidelines)
 
