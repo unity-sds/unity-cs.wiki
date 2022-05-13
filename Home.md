@@ -1,7 +1,7 @@
 Welcome to the **Unity Common Services** wiki!
 
 # Getting Started
-Description coming soon...
+ * [Introduction](https://github.com/unity-sds/unity-cs/wiki/Introduction)
 
 # About Unity Common Services
  * [Architecture](https://github.com/unity-sds/unity-cs/wiki/Architecture)
