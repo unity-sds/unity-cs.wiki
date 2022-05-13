@@ -24,6 +24,10 @@ The below diagram shows the high-level use case:
 
 ## Human-to-UI Interaction.
 description coming soon..
+<img width="784" alt="Screen Shot 2022-05-13 at 9 48 20 AM" src="https://user-images.githubusercontent.com/47542238/168330803-4d6977d7-814a-4efa-8be4-5aa3d5527010.png">
+
 
 ## Reverse Proxy Interaction.
-description coming soon..
+description coming soon.
+<img width="971" alt="Screen Shot 2022-05-13 at 9 47 29 AM" src="https://user-images.githubusercontent.com/47542238/168330505-afea123c-3df4-44ce-8947-57c3139e017e.png">
+.
