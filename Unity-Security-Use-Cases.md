@@ -37,6 +37,10 @@ If the user doesn't already have a valid token, then they are required to log in
 
 
 ## Reverse Proxy Interaction.
-description coming soon.
+In this case, a [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) sits in front of a web application, and controls access to the application.
+
+**Service Area Implementation Requirements:**
+* A reverse proxy needs to be deployed.
+* If specific resources need specific access control rules, then these rules can be added in the reverse proxy (configuration TBD).
 <img width="971" alt="Screen Shot 2022-05-13 at 9 47 29 AM" src="https://user-images.githubusercontent.com/47542238/168330505-afea123c-3df4-44ce-8947-57c3139e017e.png">
 .
