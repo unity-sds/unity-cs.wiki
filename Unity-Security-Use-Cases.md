@@ -23,7 +23,12 @@ The below diagram shows the high-level use case:
 
 
 ## Human-to-UI Interaction.
-description coming soon..
+In this case, a human user is access a web page such as:
+* HySDS UI
+* JupyterHub
+* or other web UI..
+
+If the user doesn't already have a valid token, then they are required to log in via the Cognito login page, before accessing the target web page.
 <img width="784" alt="Screen Shot 2022-05-13 at 9 48 20 AM" src="https://user-images.githubusercontent.com/47542238/168330803-4d6977d7-814a-4efa-8be4-5aa3d5527010.png">
 
 
