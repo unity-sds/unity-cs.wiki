@@ -7,6 +7,8 @@ Welcome to the **Unity Common Services** wiki!
  * [Architecture](https://github.com/unity-sds/unity-cs/wiki/Architecture)
 
 # Security
+ * [Unity Security Use Cases](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Use-Cases)
+
  * [Unity Security Guidelines](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Guidelines)
 
  * [Unity Authorization Model](https://github.com/unity-sds/unity-cs/wiki/Unity-Authorization-Model)
