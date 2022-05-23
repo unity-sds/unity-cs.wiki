@@ -104,21 +104,21 @@ For the scope of the Unity prototype, users will be assigned to Amazon Cognito G
 
 ```
 {
-    "at_hash": "zh_ureP0p1WZFLYCi9s0hw",
-    "sub": "7457c91e-aeae-490f-97ab-ff226f23c261",
+    "at_hash": "zh_ureP0p1WZFdsadadas",
+    "sub": "7457c91e-aeae-490f-97ab-sjsjkask",
     "cognito:groups": [
-        "us-east-2_icxzfOAYY_Google",
+        "us-east-2_abcde_Google",
         "Viewer",
         "Admin"
         ],
     "email_verified": true,
-    "iss": "https://cognito-idp.us-east-2.amazonaws.com/us-east-2_icxzfOAYY",
-    "cognito:username": "google_107722001779369222356",
-    "origin_jti": "3fac2719-5d8a-4e1a-aa15-7c63a16a1fbc",
-    "aud": "tdp6a1nmjm19ngbgcae225q0j",
+    "iss": "https://cognito-idp.us-east-2.amazonaws.com/us-east-2_abcdefghij",
+    "cognito:username": "google_107721234567890",
+    "origin_jti": "3fac2719-5d8a-4e1a-aa15-dsfdsfdssf",
+    "aud": "tdpfdjdhfjfhdsjhdsj",
     "identities": [
         {
-        "userId": "107722001779369222356",
+        "userId": "107721234567890",
         "providerName": "Google",
         "providerType": "Google",
         "issuer": null,
@@ -131,7 +131,7 @@ For the scope of the Unity prototype, users will be assigned to Amazon Cognito G
     "name": "AWS Test 333",
     "exp": 1643259063,
     "iat": 1643255463,
-    "jti": "885ea2e9-d973-44ac-ac9e-b7db59b7b054",
+    "jti": "885ea2e9-d973-44ac-ac9e-abcdef",
     "email": "awstestuser333@gmail.com"
 }
 ```
