@@ -35,5 +35,6 @@ COMING SOON:  Build Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
 
  * [Deployment Infrastructure Integration](https://github.com/unity-sds/unity-cs-infra#readme)
 
- * [Tagging of Cloud Resources](https://github.com/unity-sds/unity-cs/wiki/Tagging-of-Cloud-Resources)
+ * [Tagging of Cloud Resources](https://github.com/unity-sds/unity-cs/wiki/Unity-AWS-Resource-Tagging-Conventions)
+
 
