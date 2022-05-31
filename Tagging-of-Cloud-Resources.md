@@ -87,7 +87,7 @@ These tags should be provided in all AWS resources.
 | Name| Name of the resource| String | `foo-dev-sps-hysds-mid01` | True| N/A - User Defined | Technical |
 
    * Description: The name of the AWS resource. All characters need to be in lowercase.
-   * Pattern: `{Project}-{Venue}-{SubSystem}-{Capability}-{Component}`
+   * Pattern: `{Project}-{Venue}-{ServiceArea}-{Capability}-{Component}`
    * Pattern Components:
       * **Proj** :`(foo)` for the project abbreviation.
       * **Venue** :`([a-z0-9]{1,6})` See `Venue` below for more info. Limit 6 characters. Examples include dev, test, and prod.
@@ -147,9 +147,9 @@ These tags should be provided in all AWS resources.
 | ServiceArea | The name of the Unity service area | String | `sps` | True| N/A - User Defined | Business |
 
    * Description: The name of the Unity service area.
-   * Pattern: `{Subsystem}`
+   * Pattern: `{ServiceArea}`
    * Pattern Components:
-      * **Subsystem**:`(cs\|sps\|ds\|ads\|as)`|See `ServiceArea` for more info. The service area abbreviation, or "all" if the resource is to be used by all service areas
+      * **ServiceArea**:`(cs\|sps\|ds\|ads\|as)`|See `ServiceArea` for more info. The service area abbreviation, or "all" if the resource is to be used by all service areas
    * Pattern Example:
       * `sps`
 
@@ -160,7 +160,7 @@ These tags should be provided in all AWS resources.
    * Description: Name of the application.
    * Pattern: `{Capability}`
    * Pattern Components:
-      * **Capability**:`([a-z0-9]+)` for the capability that is provided by the subsystem.
+      * **Capability**:`([a-z0-9]+)` for the capability that is provided by the service area.
    * Pattern Example:
       * `hysds`
       * `tenantManager`
@@ -172,7 +172,7 @@ These tags should be provided in all AWS resources.
    * Description: Version of the application.
    * Pattern: `{CapVersion}`
    * Pattern Components:
-      * **CapVersion**:`^(\d+\.)?(\d+\.)?(\*|\d+)$` for the capability version that is provided by the subsystem.
+      * **CapVersion**:`^(\d+\.)?(\d+\.)?(\*|\d+)$` for the capability version that is provided by the service area.
    * Pattern Example:
       * `1.0.0`
       * `0.0.1`
@@ -185,7 +185,7 @@ These tags should be provided in all AWS resources.
    * Description: Release version that the application belongs to.
    * Pattern: `{Release}`
    * Pattern Components:
-      * **Release**:`^G(\d+\.)?(\d+\.)?(\*|\d+)$` for the release version that is provided by the subsystem.
+      * **Release**:`^G(\d+\.)?(\d+\.)?(\*|\d+)$` for the release version that is provided by the service area.
    * Pattern Example:
       * `G1.0`
       * `G2.1`
