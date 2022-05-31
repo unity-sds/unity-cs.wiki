@@ -27,14 +27,6 @@ This is a living document, and may be subjected to change as requirements may ch
     * [SSM Parameter Store](#ssmparam)
     * [KMS Encryption Key](#kmskey)
 
-Cost tags- TBD...
-Alfa
-Bravo
-Charlie
-Delta
-Echo
-Foxtrot
-
 ## <a name="ggl"></a>General Guidelines
 
 * All keys shall adhere to the camelcase convention
@@ -75,6 +67,12 @@ These tags should be provided in all AWS resources.
 |UserFacing| Will this resource be user facing? |
 |CritInfra| Is this resource a part of the critical infrastructure? |
 |SourceControl| Documentation or SCM link for resources deployed |
+|Alfa| Cost tag 1 -- better instructions coming soon..|
+|Bravo| Cost tag 2 -- better instructions coming soon..|
+|Charlie| Cost tag 3 -- better instructions coming soon..|
+|Delta| Cost tag 4 -- better instructions coming soon..|
+|Echo| Cost tag 5  -- better instructions coming soon..|
+|Foxtrot| Cost tag 6 -- better instructions coming soon..|
 
 > See below for the required tag specifications.
 
