@@ -1,15 +1,15 @@
-WORK IN PROGRESS (DON'T USE FOR OFFICIAL PURPOSES YET!)
+### WORK IN PROGRESS (DON'T USE FOR OFFICIAL PURPOSES YET!)
 
 
 
 
 # Unity AWS Resource Tagging Conventions
 
-#### Version 7
+#### Version 1
 
 ## Introduction
 
-Amazon Web Services provides the ability to assign metadata to AWS resources in the form of **tags**. Unity has compile a list of tags that we believe will be needed to allow the team to easily categorize resources by purpose, owner, environment, and other JPL specific criteria. This document describes Unity tagging convention and pattern for various projects.
+Amazon Web Services provides the ability to assign metadata to AWS resources in the form of **tags**. Unity has compiled a list of tags that we believe will be needed to allow the team to easily categorize resources by purpose, owner, environment, and other specific criteria. This document describes Unity tagging convention and pattern for various projects.
 
 This is a living document, and may be subjected to change as requirements may change during the developmental cycle.
 
@@ -164,7 +164,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Name| Name of the AWS Bucket| String | `foo-tb-cs3-tet-ingest-logs` | True| N/A - User Defined | Technical |
+| Name| Name of the AWS Bucket| String | `foo-tb-sps-tet-ingest-logs` | True| N/A - User Defined | Technical |
 
 * ***Name***
    * **Description:** The bucket name must be unique across all existing buckets names in Amazon S3.
@@ -176,7 +176,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
      |---------|-------------|-----------|
      |Proj |`(foo)`|Shorthand project abbreviation|
      |Venue|`([a-z0-9]+)`|See `Venue` for more info.|
-     |Subsystem|`(apss\|eas\|mcs\|rps\|ids\|cs3)`|See `Subsystem` for more info.
+     |Subsystem|`(cs\|sps\|ds\|ads\|as)`|See `Subsystem` for more info.
      |Capability|`([a-z0-9]+)`|For the name of the application. See `Capability` for more info.|
      |Component|`([a-z0-9\-]+)`|for the component that the application falls under. e.g. (backend) for backend, (ft) for frontend, etc. See `Component` for more info.|
 
@@ -222,7 +222,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Name| Name of the resource| String | `/foo/all/cs3/artifactory/_vars/ARTIFACTORY_URL` | True| N/A - User Defined | Technical |
+| Name| Name of the resource| String | `/foo/all/sps/artifactory/_vars/ARTIFACTORY_URL` | True| N/A - User Defined | Technical |
 
 * ***Name***
   * **Description:** A path-based name for SSM Parameters. Path-based naming is required because the AWS API allows for path-based lookups of Parameters
@@ -234,19 +234,19 @@ Resource specific tags takes precedence over the mandatory and optional baseline
     |---------|-------------|-----------|
     |Proj|`(foo)`| Project abbreviation|
     |Venue|`([a-z0-9])`|The venue. Examples include dev, test, and prod.|
-    |Subsystem|`(apss\|eas\|mcs\|rps\|ids\|cs3\|all)`|The subsystem abbreviation, or "all" if the resource is to be used by all subsystems |
+    |Subsystem|`(cs\|sps\|ds\|ads\|as)`|See `Subsystem` for more info. The subsystem abbreviation, or "all" if the resource is to be used by all subsystems |
     |Capability|`([a-z0-9])`|Name of the application. Truncates to 10 characters when using the short pattern. Should be unique project wide.|
     |ParamName|`([A-Z0-9])`|The name of the parameter. All caps, alphanumeric + underscores only|
       
   * **Pattern Example**:
-    * `/foo/all/cs3/artifactory/_vars/ARTIFACTORY_URL`
+    * `/foo/all/sps/artifactory/_vars/ARTIFACTORY_URL`
     * `/foo/atlo/apss/cocpit/_secrets/DB_PASSWORD`
 
 ### <a name="kmskey"></a>KMS Encryption Key
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Name| Name of the resource| String | `ec2-param/foo/dev/cs3/frontend/env` | True| N/A - User Defined | Technical |
+| Name| Name of the resource| String | `ec2-param/foo/dev/sps/frontend/env` | True| N/A - User Defined | Technical |
 
 * ***Name***
   * **Description:** A path-based alias for KMS encryption keys. Path-based naming is not required for functional reasons, but is used for readability because the primary use of KMS encryption keys is to encrypt SSM Parameters, and SSM Parameters use path-based names.
@@ -259,10 +259,10 @@ Resource specific tags takes precedence over the mandatory and optional baseline
     |Resource|`([a-z0-9)`|If the encryption key will be used to encrypt an AWS resource (e.g. an SSM Parameter), this prefix designates the resource type of the target (e.g. ssm-param for keys used to encrypt SSM Parameters).|
     |Proj|`(foo)`| Project abbreviation|
     |Venue|`([a-z0-9])`|The venue. Examples include dev, test, and prod.|
-    |Subsystem|`(apss\|eas\|mcs\|rps\|ids\|cs3\|all)`|The subsystem abbreviation, or "all" if the resource is to be used by all subsystems |
+    |Subsystem|`(cs\|sps\|ds\|ads\|as)`|See `Subsystem` for more info. The subsystem abbreviation, or "all" if the resource is to be used by all subsystems |
     |Capability|`([a-z0-9])`|Name of the application. Truncates to 10 characters when using the short pattern. Should be unique project wide.|
     |Component|`([a-z0-9]\|env)`|The component to be encrypted. `env` designates the key as an environmental encryption key to be used by multiple resources|
 
   * **Pattern Example**:
-    * `ssm-param/foo/all/cs3/artifactory/env`
+    * `ssm-param/foo/all/sps/artifactory/env`
     * `ssm-param/foo/all/env`
