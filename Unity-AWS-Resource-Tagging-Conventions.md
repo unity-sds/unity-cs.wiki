@@ -39,7 +39,6 @@ This is a living document, and may be subjected to change as requirements may ch
 * **Automation**: User for filtering resources during infrastructure automation activities
 * **Business**: To help associate AWS costs to the users of the resource
 * **Security**: For determining security configuration and compliance of AWS resources
-* **Cost**: For tracking cost..
 
 ## <a name="mbt"></a>Mandatory Baseline Tags
 
