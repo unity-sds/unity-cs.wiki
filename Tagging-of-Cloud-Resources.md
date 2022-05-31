@@ -67,7 +67,7 @@ These tags should be provided in all AWS resources.
 |Subsystem| The name of the GDS subsystem |
 |Capability| Name of the application	 |
 |CapVersion| The version number of the capability provided. Assumes semantic versioning. |
-|GDSRelease| The GDS version number that this resource belongs to. Assumes semantic versioning. |
+|Release| The version number that this resource belongs to. Assumes semantic versioning. |
 |Component| What is the primary component that makes up the application |
 |SecurityPlanID| IT Security Plan ID for the resource |
 |ExposedWeb| Will this resource be exposed to the web? |
