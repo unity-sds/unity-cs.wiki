@@ -64,7 +64,7 @@ These tags should be provided in all AWS resources.
 |POC| A list of email(s) for the point of contact for the resource |
 |Venue| The name of the venue that the resource is being deployed on |
 |Project| The name of the project (Flight mission) |
-|Subsystem| The name of the GDS subsystem |
+|ServiceArea| Which service area is this related to? |
 |Capability| Name of the application	 |
 |CapVersion| The version number of the capability provided. Assumes semantic versioning. |
 |Release| The version number that this resource belongs to. Assumes semantic versioning. |
@@ -75,7 +75,6 @@ These tags should be provided in all AWS resources.
 |UserFacing| Will this resource be user facing? |
 |CritInfra| Is this resource a part of the critical infrastructure? |
 |SourceControl| Documentation or SCM link for resources deployed |
-|ServiceArea| Which service area is this related to? |
 
 > See below for the required tag specifications.
 
@@ -169,14 +168,14 @@ Resource specific tags takes precedence over the mandatory and optional baseline
 * ***Name***
    * **Description:** The bucket name must be unique across all existing buckets names in Amazon S3.
    * **Pattern:**
-      `{Proj}-{Venue}-{Subsystem}-{Capability}-{Component or other identifiers}`
+      `{Proj}-{Venue}-{ServiceArea}-{Capability}-{Component or other identifiers}`
    * **Pattern Components**
      
      |Component|Regex Pattern|Description|
      |---------|-------------|-----------|
      |Proj |`(foo)`|Shorthand project abbreviation|
      |Venue|`([a-z0-9]+)`|See `Venue` for more info.|
-     |Subsystem|`(cs\|sps\|ds\|ads\|as)`|See `Subsystem` for more info.
+     |ServiceArea|`(cs\|sps\|ds\|ads\|as)`|See `ServiceArea` for more info.
      |Capability|`([a-z0-9]+)`|For the name of the application. See `Capability` for more info.|
      |Component|`([a-z0-9\-]+)`|for the component that the application falls under. e.g. (backend) for backend, (ft) for frontend, etc. See `Component` for more info.|
 
@@ -227,14 +226,14 @@ Resource specific tags takes precedence over the mandatory and optional baseline
 * ***Name***
   * **Description:** A path-based name for SSM Parameters. Path-based naming is required because the AWS API allows for path-based lookups of Parameters
   * **Pattern:**
-    `/{Proj}/{Venue}/{Subsystem}/{Capability}/{ParamName}`
+    `/{Proj}/{Venue}/{ServiceArea}/{Capability}/{ParamName}`
   * **Pattern Components**
  
     |Component|Regex Pattern|Description|
     |---------|-------------|-----------|
     |Proj|`(foo)`| Project abbreviation|
     |Venue|`([a-z0-9])`|The venue. Examples include dev, test, and prod.|
-    |Subsystem|`(cs\|sps\|ds\|ads\|as)`|See `Subsystem` for more info. The subsystem abbreviation, or "all" if the resource is to be used by all subsystems |
+    |ServiceArea|`(cs\|sps\|ds\|ads\|as)`|See `ServiceArea` for more info. The service area abbreviation, or "all" if the resource is to be used by all service areas |
     |Capability|`([a-z0-9])`|Name of the application. Truncates to 10 characters when using the short pattern. Should be unique project wide.|
     |ParamName|`([A-Z0-9])`|The name of the parameter. All caps, alphanumeric + underscores only|
       
@@ -251,7 +250,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
 * ***Name***
   * **Description:** A path-based alias for KMS encryption keys. Path-based naming is not required for functional reasons, but is used for readability because the primary use of KMS encryption keys is to encrypt SSM Parameters, and SSM Parameters use path-based names.
   * **Pattern:**
-    `{Resource}/{Proj}/{Venue}/{Subsystem}/{Capability}/{Component}`
+    `{Resource}/{Proj}/{Venue}/{ServiceArea}/{Capability}/{Component}`
   * **Pattern Components**
 
     |Component|Regex Pattern|Description|
@@ -259,7 +258,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
     |Resource|`([a-z0-9)`|If the encryption key will be used to encrypt an AWS resource (e.g. an SSM Parameter), this prefix designates the resource type of the target (e.g. ssm-param for keys used to encrypt SSM Parameters).|
     |Proj|`(foo)`| Project abbreviation|
     |Venue|`([a-z0-9])`|The venue. Examples include dev, test, and prod.|
-    |Subsystem|`(cs\|sps\|ds\|ads\|as)`|See `Subsystem` for more info. The subsystem abbreviation, or "all" if the resource is to be used by all subsystems |
+    |ServiceArea|`(cs\|sps\|ds\|ads\|as)`|See `ServiceArea` for more info. The service area abbreviation, or "all" if the resource is to be used by all service areas |
     |Capability|`([a-z0-9])`|Name of the application. Truncates to 10 characters when using the short pattern. Should be unique project wide.|
     |Component|`([a-z0-9]\|env)`|The component to be encrypted. `env` designates the key as an environmental encryption key to be used by multiple resources|
 
