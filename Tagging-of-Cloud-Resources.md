@@ -82,7 +82,194 @@ These tags should be provided in all AWS resources.
 
 ### Baseline Tags Specifications
 
-coming soon..
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Name| Name of the resource| String | `foo-dev-sps-hysds-mid01` | True| N/A - User Defined | Technical |
+
+   * Description: The name of the AWS resource. All characters need to be in lowercase.
+   * Pattern: `{Project}-{Venue}-{SubSystem}-{Capability}-{Component}`
+   * Pattern Components:
+      * **Proj** :`(foo)` for the project abbreviation.
+      * **Venue** :`([a-z0-9]{1,6})` See `Venue` below for more info. Limit 6 characters. Examples include dev, test, and prod.
+      * **ServiceArea**:`(cs\|sps\|ds\|ads\|as)` See `ServiceArea` for more info. The service area abbreviation, or "all" if the resource is to be used by all service areas
+      * **Capability**: `([a-z0-9]+)` for the name of the application. See `Capability` below for more info. Should be unique project wide.
+      * **Component**: `([a-z0-9]+)` for the component that the application falls under. e.g. (backend) for backend, (ft) for frontend, etc. See `Component` below for more info.
+   * Pattern Example:
+      * `foo-dev-sps-hysds-mid01`
+      * `foo-train1-rps-rsvp-ft01`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Creator | Email of the creator of the resource | String | `foo@jpl.nasa.gov` | True| N/A - User Defined | Business |
+
+   * Description: The email of the creator of the AWS resource.
+   * Pattern: `{Email}`
+   * Pattern Components:
+      * **Email** :`(^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$)` for the email of the creator of the resource.
+   * Pattern Example:
+      * `foo@jpl.nasa.gov`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| POC | A list of email(s) for the point of contact for the resource. | String | `foo-sps@jpl.nasa.gov:foo-ds@jpl.nasa.gov` | True| N/A - User Defined | Business |
+
+   * Description: The list of the point of contacts that is responsible for the resource is being deployed on.
+   * Pattern: `{Poc}`
+   * Pattern Components:
+      * **Poc**:`([a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+)` for the email of the creator of the resource.
+   * Pattern Example:
+      * `foo@jpl.nasa.gov`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Venue | The name of the venue that the resource is being deployed on. | String | `dev` | True| N/A - User Defined| Technical |
+
+   * Description: The name of the venue that the resource is being deployed on.
+   * Pattern: `{Venue}`
+   * Pattern Components:
+      * **Venue**:`(dev|test|prod)` for development, test, production
+   * Pattern Example:
+      * `dev`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Project | The name of the project (Flight mission)| String | `foo` | True| `foo` | Business |
+
+   * Description: The name of the project (Flight mission).
+   * Pattern: `{Project}`
+   * Pattern Components:
+      * **Project**:`(foo)` for the shorthand project abbreviation
+   * Pattern Example:
+      * `foo`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| ServiceArea | The name of the Unity service area | String | `sps` | True| N/A - User Defined | Business |
+
+   * Description: The name of the Unity service area.
+   * Pattern: `{Subsystem}`
+   * Pattern Components:
+      * **Subsystem**:`(cs\|sps\|ds\|ads\|as)`|See `ServiceArea` for more info. The service area abbreviation, or "all" if the resource is to be used by all service areas
+   * Pattern Example:
+      * `sps`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Capability | Name of the application | String | `hysds` | True| N/A - User Defined | Technical |
+
+   * Description: Name of the application.
+   * Pattern: `{Capability}`
+   * Pattern Components:
+      * **Capability**:`([a-z0-9]+)` for the capability that is provided by the subsystem.
+   * Pattern Example:
+      * `hysds`
+      * `tenantManager`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| CapVersion | The version number of the capability provided. Assumes semantic versioning. | String | `1.0.1` | True| N/A - User Defined | Technical |
+
+   * Description: Version of the application.
+   * Pattern: `{CapVersion}`
+   * Pattern Components:
+      * **CapVersion**:`^(\d+\.)?(\d+\.)?(\*|\d+)$` for the capability version that is provided by the subsystem.
+   * Pattern Example:
+      * `1.0.0`
+      * `0.0.1`
+      * `1.23.1`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Release | The release version number that this resource belongs to. Assumes semantic versioning. | String | `G3.0` | True | N/A - User Defined | Technical |
+
+   * Description: Release version that the application belongs to.
+   * Pattern: `{Release}`
+   * Pattern Components:
+      * **Release**:`^G(\d+\.)?(\d+\.)?(\*|\d+)$` for the release version that is provided by the subsystem.
+   * Pattern Example:
+      * `G1.0`
+      * `G2.1`
+      * `G3.0.1`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Component | What is the primary component that makes up the application | String |`java` | True | N/A - User Defined | Technical |
+
+   * Description: The primary type of application/runtime that will be run on this resource.
+   * Pattern: `{Component}`
+   * Pattern Components:
+      * **Component**:`([a-z0-9]+)` for the primary type of application/runtime that run or support for this resource.
+   * Pattern Example:
+      * `nodejs`
+      * `mysql`
+      * `tomcat`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| SecurityPlanID | IT Security Plan ID for the resource | Unsigned Int | `644 ` | True| `644` | Security |
+
+   * Description: The JPL security plan ID that this resource falls under.
+   * Pattern: `{PlanId}`
+   * Pattern Components:
+      * **PlanId**:`([0-9]+)` for JPL security plan ID for this resource.
+   * Pattern Example:
+      * `644`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| ExposedWeb | Will this resource be exposed to the web? | Boolean | `false` | True| `false` | Security |
+
+   * Description: Is this resource exposed to the web?
+   * Pattern: `{ExposedWeb}`
+   * Pattern Components:
+      * **ExposedWeb**:`([true|false]{1})` for true or false
+   * Pattern Example:
+      * `false`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| Experimental | Is this an experimental resource? | Boolean | `false` | True| `false` | Automation, Technical |
+
+   * Description: Is this an experimental resource? If so, it will be removed after a period of time.
+   * Pattern: `{Experimental}`
+   * Pattern Components:
+      * **Experiment**:`([true|false]{1})` for true or false
+   * Pattern Example:
+      * `false`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| UserFacing | Will this resource be user facing? | Boolean | `false` | True| `false` | Security |
+
+   * Description: Is this resource user facing? Does the user interact directly with this resource?
+   * Pattern: `{UserFacing}`
+   * Pattern Components:
+      * **UserFacing**:`([true|false]{1})` for true or false
+   * Pattern Example:
+      * `false`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| CritInfra | Is this resource a part of the critical infrastructure? | Unsigned Int | `5` |True| `1` | Automation, Technical |
+
+* <a name="headCritInfra"></a>**CritInfra**
+   * Description: What is the level of criticality of the resource? This is mesaured on a scale of 5, with 5 being the most critical.
+   * Pattern: `{CritInfra}`
+   * Pattern Components:
+      * **CritInfra**: `([0-5]{1})` for the scale of criticality. How important is this resource (With 5 being critical, i.e. 24/7/365)
+   * Pattern Example:
+      * `5`
+
+| Tag | Description | Type | Pattern Example | Required | Default Value| Category |
+| ----| ------------| ---  | -------------- | ----------| ------------ | ----|
+| SourceControl | Documentation or SCM link for resources deployed | String |`https://github.com/binder-examples/continuous-build/blob/foo-G2.1_DS_art_1.0.0.tar.gz` | True | N/A - User Defined | Technical |
+
+   * Description: This should be an URL to the source code/or documentation of the software deployed on the resource.
+   * Pattern: `{SourceControl}`
+   * Pattern Components:
+      * **SourceControl**:`^((http[s]?|ftp):\/)?\/?([^:\/\s]+)((\/\w+)*\/)([\w\-\.]+[^#?\s]+)(.*)?(#[\w\-]+)?$` for identifying the source of the software deployed
+   * Pattern Example:
+      * <https://artifactory.com/artifactory/webapp/#/artifacts/browse/tree/Properties/general/foo-G2.1_DS_art_1.0.0.tar.gz>
 
 ## <a name="ac"></a>Abbreviation Conventions
 
@@ -199,7 +386,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Name| Name of the resource| String | `dev-cocpit-00` | True| N/A - User Defined | Technical |
+| Name| Name of the resource| String | `dev-hysds-00` | True| N/A - User Defined | Technical |
 
 * ***Name***
   * **Description:** The short name of the AWS resource. All characters need to be in lowercase. The short version is used to name resources with character limit restrictions.
@@ -215,7 +402,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
       
   * **Pattern Example**:
     * `train1-rsvp-1`
-    * `dev-cocpit-5f`
+    * `dev-hysds-5f`
     
 ### <a name="ssmparam"></a>SSM Parameter Store
 
@@ -239,7 +426,7 @@ Resource specific tags takes precedence over the mandatory and optional baseline
       
   * **Pattern Example**:
     * `/foo/all/sps/artifactory/_vars/ARTIFACTORY_URL`
-    * `/foo/atlo/apss/cocpit/_secrets/DB_PASSWORD`
+    * `/foo/test/sps/hysds/_secrets/DB_PASSWORD`
 
 ### <a name="kmskey"></a>KMS Encryption Key
 
