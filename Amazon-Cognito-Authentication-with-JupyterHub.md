@@ -30,7 +30,7 @@ jupyterhub --generate-config
 9. Add or modify the following configurations in `jupyterhub_config.py` file.
 ```
 # This should match with the IP address of the host machine
-c.JupyterHub.hub_ip = '192.168.0.102'
+c.JupyterHub.hub_ip = '192.168.0.1'
 
 c.JupyterHub.spawner_class = 'dockerspawner.DockerSpawner'
 c.DockerSpawner.image = 'jupyterhub/singleuser:latest'
@@ -38,14 +38,18 @@ c.DockerSpawner.image = 'jupyterhub/singleuser:latest'
 from oauthenticator.generic import GenericOAuthenticator
 c.JupyterHub.authenticator_class = GenericOAuthenticator
 c.OAuthenticator.oauth_callback_url = "http://localhost:8000/hub/oauth_callback"
+
+# Please get the correct Unity Cognito user pool client ID and client secret from Unity CS team
 c.OAuthenticator.client_id = "<ADD COGNITO CLIENT ID HERE>"
 c.OAuthenticator.client_secret = "<ADD COGNITO CLIENT SECRET HERE>"
 
 c.GenericOAuthenticator.login_service = "Unity Common Services"
 c.GenericOAuthenticator.username_key = "username"
-c.GenericOAuthenticator.authorize_url = "https://unity-cs-sample-user-pool.auth.us-east-2.amazoncognito.com/oauth2/authorize"
-c.GenericOAuthenticator.token_url = "https://unity-cs-sample-user-pool.auth.us-east-2.amazoncognito.com/oauth2/token"
-c.GenericOAuthenticator.userdata_url = "https://unity-cs-sample-user-pool.auth.us-east-2.amazoncognito.com/oauth2/userInfo"
+
+# Please get the correct Unity Cognito user pool domain name from Unity CS team
+c.GenericOAuthenticator.authorize_url = "https://unity.auth.us-west-2.amazoncognito.com/oauth2/authorize"
+c.GenericOAuthenticator.token_url = "https://unity.auth.us-west-2.amazoncognito.com/oauth2/token"
+c.GenericOAuthenticator.userdata_url = "https://unity.auth.us-west-2.amazoncognito.com/oauth2/userInfo"
 
 # Add list of admin users (additional users can be added through the JupyterHub UI)
 c.Authenticator.admin_users = {'awstestuser777'}
