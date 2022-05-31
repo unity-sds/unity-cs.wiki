@@ -3,7 +3,7 @@ WORK IN PROGRESS (DON'T USE FOR OFFICIAL PURPOSES YET!)
 
 
 
-# CS3 AWS Resource Tagging Conventions
+# Unity AWS Resource Tagging Conventions
 
 #### Version 7
 
