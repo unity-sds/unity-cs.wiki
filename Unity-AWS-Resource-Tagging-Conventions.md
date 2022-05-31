@@ -1,10 +1,5 @@
 ### WORK IN PROGRESS (DON'T USE FOR OFFICIAL PURPOSES YET!)
 
-
-
-
-# Unity AWS Resource Tagging Conventions
-
 #### Version 1
 
 ## Introduction
