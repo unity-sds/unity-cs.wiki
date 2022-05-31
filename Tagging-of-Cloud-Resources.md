@@ -9,7 +9,7 @@ WORK IN PROGRESS (DON'T USE FOR OFFICIAL PURPOSES YET!)
 
 ## Introduction
 
-Amazon Web Services provides the ability to assign metadata to AWS resources in the form of **tags**. CS3 has compile a list of tags that we believe will be needed to allow the team to easily categorize resources by purpose, owner, environment, and other JPL specific criteria. This document describes CS3 tagging convention and pattern for the Mars 2020 project.
+Amazon Web Services provides the ability to assign metadata to AWS resources in the form of **tags**. Unity has compile a list of tags that we believe will be needed to allow the team to easily categorize resources by purpose, owner, environment, and other JPL specific criteria. This document describes Unity tagging convention and pattern for various projects.
 
 This is a living document, and may be subjected to change as requirements may change during the developmental cycle.
 
