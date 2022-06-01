@@ -65,7 +65,7 @@ Additional Notes:
 * The oauth_callback_url doesn’t have to be visible to Cognito or AWS.
 * The oauth_callback_url is just a way of telling Cognito that “This is the URL that you should  redirect the client’s web browser to, after the authentication“.
 * I had http://localhost:8000/hub/oauth_callback setup as Callback URL in Cognito App Client setup and it allowed me to redirect to my localhost URL.
-* When I setup JupyterHub on AWS, I used https://alb-jupyter-hub-123456.us-east-2.elb.amazonaws.com/hub/oauth_callback as Callback URL in Cognito App Client setup and it allowed me to redirect to my AWS load balancer URL (in this case I had to use a Application Load Balancer in front of my EC2 instance hosting the JupyetHub, because Cognito needs https URLs for callback URLs other than localhost URLs.
+* When I setup JupyterHub on AWS, I used https://alb-jupyter-hub-123456.us-westt-2.elb.amazonaws.com/hub/oauth_callback as Callback URL in Cognito App Client setup and it allowed me to redirect to my AWS load balancer URL (in this case I had to use a Application Load Balancer in front of my EC2 instance hosting the JupyetHub, because Cognito needs https URLs for callback URLs other than localhost URLs.
 * In Cognito, we can create multiple App Clients, and ideally we should create seperate App Clients for different Callback URLs (E.g. one App Client for hysds_ui, another App Client for JupyterHub)
 
 
