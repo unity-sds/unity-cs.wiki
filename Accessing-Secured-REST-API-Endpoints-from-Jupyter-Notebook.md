@@ -2,6 +2,10 @@ A JupyterHub was setup on AWS as explained in https://github.com/unity-sds/unity
 
 The same JupyterHub was used to login (with Cognito) and open a Jupyter Notebook.
 
+![](https://github.com/unity-sds/unity-cs-security/blob/main/code_samples/wpst/screenshots/jnb-homepage.png)
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/code_samples/wpst/screenshots/jnb-cognito-login.png)
+
 
 ## Getting an access token from a Jupyter Notebook
 
@@ -24,6 +28,8 @@ After opening the Jupiter Notebook, a JWT token can be obtained by using an appr
    "ClientId" : "<COGNITO_CLIENT_ID>"
 }
 ```
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/code_samples/wpst/screenshots/jnb-wpst-auth-configs.png)
 
 2) Upload the above `auth.json` to Jupyter Notebook.
 
@@ -53,6 +59,8 @@ access_token = res.json()['AuthenticationResult']['AccessToken']
 
 ```
 
+![](https://github.com/unity-sds/unity-cs-security/blob/main/code_samples/wpst/screenshots/jnb-wpst-jwt-token-request.png)
+
 ## Accessing a secured REST API from Jupyter Notebook
 
 The access_token obtained in above section can be passed as the Authorization header to access a secured REST API as follows. The following example has URL specific to WPS-T endpoints. You may change this URL to match with your setup.
@@ -78,5 +86,9 @@ The access_token obtained in above section can be passed as the Authorization he
     # Print the response
     print(response.json())
 ```
+![](https://github.com/unity-sds/unity-cs-security/blob/main/code_samples/wpst/screenshots/jnb-wpst-rest-api-request.png)
+
 
 2. Execute the above code in Jupyter Notebook to see the results.
+
+![](https://github.com/unity-sds/unity-cs-security/blob/main/code_samples/wpst/screenshots/jnb-wpst-rest-api-response.png)
