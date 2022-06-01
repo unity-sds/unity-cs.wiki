@@ -75,7 +75,7 @@ The access_token obtained in above section can be passed as the Authorization he
     # GET request (use requests.post for POST requests)
     response = requests.get(url, headers=headers)
 
-    # Print all tokens
+    # Print the response
     print(response.json())
 ```
 
