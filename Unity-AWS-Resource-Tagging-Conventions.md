@@ -50,7 +50,7 @@ These tags should be provided in all AWS resources.
 |Creator| Email of the creator of the resource |
 |POC| A list of email(s) for the point of contact for the resource |
 |Venue| The name of the venue that the resource is being deployed on |
-|Project| The name of the project (Flight mission) |
+|Project| The name of the project |
 |ServiceArea| Which service area is this related to? |
 |Capability| Name of the application	 |
 |CapVersion| The version number of the capability provided. Assumes semantic versioning. |
@@ -77,7 +77,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Name| Name of the resource| String | `foo-dev-sps-hysds-mid01` | True| N/A - User Defined | Technical |
+| **Name**| Name of the resource| String | `foo-dev-sps-hysds-mid01` | True| N/A - User Defined | Technical |
 
    * Description: The name of the AWS resource. All characters need to be in lowercase.
    * Pattern: `{Project}-{Venue}-{ServiceArea}-{Capability}-{Component}`
@@ -93,7 +93,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Creator | Email of the creator of the resource | String | `foo@jpl.nasa.gov` | True| N/A - User Defined | Business |
+| **Creator** | Email of the creator of the resource | String | `foo@jpl.nasa.gov` | True| N/A - User Defined | Business |
 
    * Description: The email of the creator of the AWS resource.
    * Pattern: `{Email}`
@@ -104,7 +104,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| POC | A list of email(s) for the point of contact for the resource. | String | `foo-sps@jpl.nasa.gov:foo-ds@jpl.nasa.gov` | True| N/A - User Defined | Business |
+| **POC** | A list of email(s) for the point of contact for the resource. | String | `foo-sps@jpl.nasa.gov:foo-ds@jpl.nasa.gov` | True| N/A - User Defined | Business |
 
    * Description: The list of the point of contacts that is responsible for the resource is being deployed on.
    * Pattern: `{Poc}`
@@ -115,7 +115,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Venue | The name of the venue that the resource is being deployed on. | String | `dev` | True| N/A - User Defined| Technical |
+| **Venue** | The name of the venue that the resource is being deployed on. | String | `dev` | True| N/A - User Defined| Technical |
 
    * Description: The name of the venue that the resource is being deployed on.
    * Pattern: `{Venue}`
@@ -126,7 +126,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Project | The name of the project (Flight mission)| String | `foo` | True| `foo` | Business |
+| **Project** | The name of the project | String | `foo` | True| `foo` | Business |
 
    * Description: The name of the project (Flight mission).
    * Pattern: `{Project}`
@@ -137,7 +137,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| ServiceArea | The name of the Unity service area | String | `sps` | True| N/A - User Defined | Business |
+| **ServiceArea** | The name of the Unity service area | String | `sps` | True| N/A - User Defined | Business |
 
    * Description: The name of the Unity service area.
    * Pattern: `{ServiceArea}`
@@ -148,7 +148,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Capability | Name of the application | String | `hysds` | True| N/A - User Defined | Technical |
+| **Capability** | Name of the application | String | `hysds` | True| N/A - User Defined | Technical |
 
    * Description: Name of the application.
    * Pattern: `{Capability}`
@@ -160,7 +160,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| CapVersion | The version number of the capability provided. Assumes semantic versioning. | String | `1.0.1` | True| N/A - User Defined | Technical |
+| **CapVersion** | The version number of the capability provided. Assumes semantic versioning. | String | `1.0.1` | True| N/A - User Defined | Technical |
 
    * Description: Version of the application.
    * Pattern: `{CapVersion}`
@@ -173,7 +173,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Release | The release version number that this resource belongs to. Assumes semantic versioning. | String | `G3.0` | True | N/A - User Defined | Technical |
+| **Release** | The release version number that this resource belongs to. Assumes semantic versioning. | String | `G3.0` | True | N/A - User Defined | Technical |
 
    * Description: Release version that the application belongs to.
    * Pattern: `{Release}`
@@ -186,7 +186,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Component | What is the primary component that makes up the application | String |`java` | True | N/A - User Defined | Technical |
+| **Component** | What is the primary component that makes up the application | String |`java` | True | N/A - User Defined | Technical |
 
    * Description: The primary type of application/runtime that will be run on this resource.
    * Pattern: `{Component}`
@@ -199,7 +199,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| SecurityPlanID | IT Security Plan ID for the resource | Unsigned Int | `644 ` | True| `644` | Security |
+| **SecurityPlanID** | IT Security Plan ID for the resource | Unsigned Int | `644 ` | True| `644` | Security |
 
    * Description: The JPL security plan ID that this resource falls under.
    * Pattern: `{PlanId}`
@@ -210,7 +210,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| ExposedWeb | Will this resource be exposed to the web? | Boolean | `false` | True| `false` | Security |
+| **ExposedWeb** | Will this resource be exposed to the web? | Boolean | `false` | True| `false` | Security |
 
    * Description: Is this resource exposed to the web?
    * Pattern: `{ExposedWeb}`
@@ -221,7 +221,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| Experimental | Is this an experimental resource? | Boolean | `false` | True| `false` | Automation, Technical |
+| **Experimental** | Is this an experimental resource? | Boolean | `false` | True| `false` | Automation, Technical |
 
    * Description: Is this an experimental resource? If so, it will be removed after a period of time.
    * Pattern: `{Experimental}`
@@ -232,7 +232,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| UserFacing | Will this resource be user facing? | Boolean | `false` | True| `false` | Security |
+| **UserFacing** | Will this resource be user facing? | Boolean | `false` | True| `false` | Security |
 
    * Description: Is this resource user facing? Does the user interact directly with this resource?
    * Pattern: `{UserFacing}`
@@ -243,7 +243,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| CritInfra | Is this resource a part of the critical infrastructure? | Unsigned Int | `5` |True| `1` | Automation, Technical |
+| **CritInfra** | Is this resource a part of the critical infrastructure? | Unsigned Int | `5` |True| `1` | Automation, Technical |
 
 * <a name="headCritInfra"></a>**CritInfra**
    * Description: What is the level of criticality of the resource? This is mesaured on a scale of 5, with 5 being the most critical.
@@ -255,7 +255,7 @@ These tags should be provided in all AWS resources.
 
 | Tag | Description | Type | Pattern Example | Required | Default Value| Category |
 | ----| ------------| ---  | -------------- | ----------| ------------ | ----|
-| SourceControl | Documentation or SCM link for resources deployed | String |`https://github.com/binder-examples/continuous-build/blob/foo-G2.1_DS_art_1.0.0.tar.gz` | True | N/A - User Defined | Technical |
+| **SourceControl** | Documentation or SCM link for resources deployed | String |`https://github.com/binder-examples/continuous-build/blob/foo-G2.1_DS_art_1.0.0.tar.gz` | True | N/A - User Defined | Technical |
 
    * Description: This should be an URL to the source code/or documentation of the software deployed on the resource.
    * Pattern: `{SourceControl}`
