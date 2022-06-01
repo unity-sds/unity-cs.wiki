@@ -6,7 +6,7 @@ In this case, there is a need to call/interact with one service endpoint, from a
 
 For example, the "caller program" could be:
 *  a **Python program** calling a REST API,
-*  a **Jupyter Notebook** making a service call,
+*  [a Jupyter Notebook making a service call](https://github.com/unity-sds/unity-cs/wiki/Amazon-Cognito-Authentication-with-JupyterHub),
 *  a web application **backend service** layer, calling a REST API,
 *  a **JavaScript API call** from a UI page,
 *  etc..
