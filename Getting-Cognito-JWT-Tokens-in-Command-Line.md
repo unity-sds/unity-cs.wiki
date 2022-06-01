@@ -21,7 +21,7 @@ The following approaches can be used to get JWT tokens in command line, for a us
    * The username and password of the user
    * The ClientId of the related App Client configured in Cognito
 
-   Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
+   Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values. The relevant COGNITO_CLIENT_ID can be obtained from the Unity CS team.
 
 `auth.json`
 ```json
@@ -48,7 +48,7 @@ https://cognito-idp.<AWS_REGION>.amazonaws.com/
 
 1) Make sure that the AWS CLI is [installed](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and configured in your local environment.
 
-2) Execute the following command (Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>`, `<USER_PASSWORD>` and `<AWS_REGION>` with correct values).
+2) Execute the following command (Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>`, `<USER_PASSWORD>` and `<AWS_REGION>` with correct values. The relevant COGNITO_CLIENT_ID can be obtained from the Unity CS team). 
 
 ```bash
 aws cognito-idp initiate-auth --region <AWS_REGION> --auth-flow USER_PASSWORD_AUTH --client-id <COGNITO_CLIENT_ID> --auth-parameters USERNAME=<USER_NAME>,PASSWORD=<USER_PASSWORD>
@@ -61,7 +61,7 @@ aws cognito-idp initiate-auth --region <AWS_REGION> --auth-flow USER_PASSWORD_AU
    * The username and password of the user
    * The ClientId of the related App Client configured 
 
-   Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values.
+   Replace `<COGNITO_CLIENT_ID>`, `<USER_NAME>` and the `<USER_PASSWORD>` with the correct values. The relevant COGNITO_CLIENT_ID can be obtained from the Unity CS team.
 
 `auth.json`
 ```json
