@@ -12,7 +12,7 @@ Example of injections:
 **Q:**  How does the transformer component get invoked?
 
 **A:**  It will run transparently inside of GH actions, upon deployment
-
+---
 **Q:**  Can I run the transformer manually?
 
 **A:**  You can run the binary directly, but it's preferred that you run it via the deployment GitHub Actions methodology, as it will be more closer to what's actually run in production.
