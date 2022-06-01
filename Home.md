@@ -35,6 +35,8 @@ COMING SOON:  Build Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
 
  * [Deployment Infrastructure Integration](https://github.com/unity-sds/unity-cs-infra#readme)
 
+ * [Terraform Transformer Component](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
+
  * [Unity AWS Resource Tagging Conventions](https://github.com/unity-sds/unity-cs/wiki/Unity-AWS-Resource-Tagging-Conventions)
 
 
