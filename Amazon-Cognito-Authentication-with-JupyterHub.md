@@ -1,6 +1,6 @@
 # Integrating Amazon Cognito Authentication with JupyterHub
 
-**Note: **The screenshots in this example shows a JupyterHub setup in localhost. However, the same steps were tested with an AWS EC2 instance too. On AWS, an application load balancer was setup in front of the ED2 insatnce. Then in the step 9 below the `c.OAuthenticator.oauth_callback_url = "http://localhost:8000/hub/oauth_callback"` was changed to AWS ALB URL as `c.OAuthenticator.oauth_callback_url = "https://alb-jupyter-hub-123456.us-westt-2.elb.amazonaws.com/hub/oauth_callback"`.
+**Note:** The screenshots in this example shows a JupyterHub setup in localhost. However, the same steps were tested with an AWS EC2 instance too. On AWS, an application load balancer was setup in front of the ED2 insatnce. Then in the step 9 below the `c.OAuthenticator.oauth_callback_url = "http://localhost:8000/hub/oauth_callback"` was changed to AWS ALB URL as `c.OAuthenticator.oauth_callback_url = "https://alb-jupyter-hub-123456.us-westt-2.elb.amazonaws.com/hub/oauth_callback"`.
 
 
 Amazon Cognito Authentication can be integrated with JupyterHub as follows.
