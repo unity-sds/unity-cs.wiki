@@ -42,6 +42,6 @@ COMING SOON:  Build Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
 # Management and Monitoring
  * [Viewing MCP Cloud Costs](https://github.com/unity-sds/unity-cs/wiki/Viewing-MCP-Cloud-Costs)
 
- * Querying Tagged Resources -- article coming soon...
+ * [Querying Tagged Resources](https://github.com/unity-sds/unity-cs/wiki/Querying-Tagged-Resources)
 
 
