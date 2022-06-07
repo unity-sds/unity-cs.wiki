@@ -14,6 +14,7 @@
   * Storing sensitive credentials for publishing artifacts
   * Specifying a repository to house artifacts/containers
 * Deploy
+  * Deployment Catalog
   * Preparing terraform scripts for automated deployment
   * Prepare initial terraform metadata (work with U-CS injection tools)
   * Push-button deployment via Github Actions
