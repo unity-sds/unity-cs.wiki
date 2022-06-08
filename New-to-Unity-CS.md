@@ -27,8 +27,8 @@ If you application requires authentication services please read the following se
   * [Preparing terraform scripts for automated deployment](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
   * Prepare initial terraform metadata (work with U-CS injection tools)
   * [Common Entry Points for Deployment](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md)
-  * Push-button deployment via Github Actions
-* Smoke Test <br/> Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
+  * [Push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#push-button-deployments-via-github-actions)
+* [Smoke Test](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#smoke-testing) <br/> Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
   * [Common entry point for smoke tests](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#common-entry-points-1)
   * Kickoff smoke tests
   * Initiate rollback in case of failure
