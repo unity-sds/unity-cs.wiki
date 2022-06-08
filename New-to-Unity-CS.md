@@ -9,7 +9,7 @@ If you application requires authentication services please read the following se
   * UI Authentication
 
 ## Application Integration
-* Build -  Getting started with the common build system and containerization.
+* Build -  <br/>Getting started with the common build system and containerization.
   * Dockerized builds with a common entry point
   * Kickoff build
   * Storing docker containers
