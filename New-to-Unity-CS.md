@@ -5,8 +5,9 @@ If, after working through this guide, you are still stuck, please create a [disc
 ## Security
 If you application requires authentication services please read the following section as they contain import information about the operation of security services within the Unity platform
 * Authorization and Authentication
-  * API Authentication
-  * UI Authentication
+  * [Security Guidelines](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Guidelines)
+  * [API Authentication](https://github.com/unity-sds/unity-cs-security/tree/main/code_samples/hysds_mozart_mock_consumer)
+  * [UI Authentication](https://github.com/unity-sds/unity-cs-security/tree/main/code_samples/hysds_ui_with_auth)
 
 ## Application Integration
 * Build <br/> Getting started with the common build system and containerization.
@@ -23,7 +24,7 @@ If you application requires authentication services please read the following se
   * Specifying a repository to house artifacts/containers
 * Deploy <br/> Dealing with deploying your application into Unity. Terraform scripts, tags and how to run the deployment.
   * Deployment Catalog
-  * Preparing terraform scripts for automated deployment
+  * [Preparing terraform scripts for automated deployment](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
   * Prepare initial terraform metadata (work with U-CS injection tools)
   * Push-button deployment via Github Actions
 * Smoke Test <br/> Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
