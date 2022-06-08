@@ -9,31 +9,31 @@ If you application requires authentication services please read the following se
   * UI Authentication
 
 ## Application Integration
-* Build -  <br/>Getting started with the common build system and containerization.
+* Build <br/> Getting started with the common build system and containerization.
   * Dockerized builds with a common entry point
   * Kickoff build
   * Storing docker containers
-* Unit test - Unit(y) testing your application prior to acceptance and deployment with Unity CS
+* Unit test <br/> Unit(y) testing your application prior to acceptance and deployment with Unity CS
   * Common entry point for unit tests
   * Kickoff unit tests
   * Dockerized environment for unit testing
   * Publishing test results
-* Publish - Information relating to central repositories and sensitive information, secrets and other items that need keeping away from prying eyes.
+* Publish <br/> Information relating to central repositories and sensitive information, secrets and other items that need keeping away from prying eyes.
   * Storing sensitive credentials for publishing artifacts
   * Specifying a repository to house artifacts/containers
-* Deploy - Dealing with deploying your application into Unity. Terraform scripts, tags and how to run the deployment.
+* Deploy <br/> Dealing with deploying your application into Unity. Terraform scripts, tags and how to run the deployment.
   * Deployment Catalog
   * Preparing terraform scripts for automated deployment
   * Prepare initial terraform metadata (work with U-CS injection tools)
   * Push-button deployment via Github Actions
-* Smoke Test - Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
+* Smoke Test <br/> Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
   * Common entry point for smoke tests
   * Kickoff smoke tests
   * Initiate rollback in case of failure
-* Management and Monitoring - How to keep track of your costs and resources within Unity CS.
+* Management and Monitoring <br/> How to keep track of your costs and resources within Unity CS.
   * Cost monitoring
   * Resource monitoring (aws tag based queries)
   * Logging (kubernetes, system logs, application monitoring)
-* Teardown - Removing or rolling back your application within the Unity CS environment.
+* Teardown <br/> Removing or rolling back your application within the Unity CS environment.
   * Re-deploy previous version OR
   * Terraform destroy via push-button
