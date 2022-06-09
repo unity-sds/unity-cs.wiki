@@ -21,6 +21,21 @@ Dev, Staging and Prod also have different requirements in terms of sizing, high 
 
 ## Usage
 
+You can run the Transformer locally to check the scripts. To do this follow the following instructions.
+
+### Download
+Download a binary for your platform from the latest release [here](https://github.com/unity-sds/unity-cs-terraform-transformer/releases)
+If you're a Mac user, you need to grab the Darwin variant, Windows and Linux are pretty obvious.
+
+### CLI
+
+From the command line you can run the tool as follows:
+
+```shell
+./terraform-transformer parser -t tom -p test --creator tom@spicule.co.uk --venue dev --servicearea cs --capability hysds --capversion 0.0.1 --release G1.0.0 --component python --securityplan 644 --exposed true --experimental false --userfacing true --critinfra 2 --project testproj
+
+```
+
 
 ## Examples
 
