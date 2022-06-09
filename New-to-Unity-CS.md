@@ -39,9 +39,9 @@ If, after working through this guide, you are still stuck, please create a [disc
   * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/main/README_deploy.md#push-button-deployments-via-github-actions).
 
 **Behind the scenes, the Unity CS deployment framework will:**
-  * merge your terraform scripts with other core "supporting" terraform scripts
-  * perform necessary [terraform transformations and required tagging](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
-  * deploy all resources (core supporting resources + your resources) to AWS, using the merged/modified terraform scripts.
+  * Copy over core U-CS terraform "support" scripts to your repository (to be co-located with your terraform scripts)
+  * Perform necessary [terraform transformations and required tagging](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
+  * Deploy all resources (core supporting resources + your resources) to AWS, using the merged/modified terraform scripts.
 
 **Other related documentation:**
   * Deployment Catalog
