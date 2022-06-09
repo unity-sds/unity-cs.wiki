@@ -10,32 +10,53 @@ If you application requires authentication services please read the following se
   * [UI Authentication](https://github.com/unity-sds/unity-cs-security/tree/main/code_samples/hysds_ui_with_auth)
 
 ## Application Integration
-* Build <br/> Getting started with the common build system and containerization.
+
+### Building
+Getting started with the common build system and containerization.
   * Dockerized builds with a common entry point
   * Kickoff build
   * Storing docker containers
-* Unit test <br/> Unit(y) testing your application prior to acceptance and deployment with Unity CS
+
+### Unit Tests
+Unit(y) testing your application prior to acceptance and deployment with Unity CS
   * Common entry point for unit tests
   * Kickoff unit tests
   * Dockerized environment for unit testing
   * Publishing test results
-* Publish <br/> Information relating to central repositories and sensitive information, secrets and other items that need keeping away from prying eyes.
+
+### Publish <br/> Information relating to central repositories and sensitive information, secrets and other items that need keeping away from prying eyes.
   * Storing sensitive credentials for publishing artifacts
   * Specifying a repository to house artifacts/containers
-* Deploy <br/> Dealing with deploying your application into Unity. Terraform scripts, tags and how to run the deployment.
+
+### Deployment
+#### The Unity CS deployment framework can facilitate the deployment of Unity service area components to the cloud.
+<br/>The main things that you, as a service area, need to do to integrate with the Unity CS deployment framework are as follows:
+  * Identify what components you need to deploy, and create terraform scripts for them
+  * Create an initial terraform metadata file, that identifies basic information about your deployment
+  * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#push-button-deployments-via-github-actions).
+
+Behind the scenes, the Unity CS deployment framework will:
+  * merge your terraform scripts with other core "supporting" terraform scripts
+  * perform necessary [terraform transformations and required tagging](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
+  * deploy all resources (core supporting resources + your resources) to AWS.
+
+Other related documentation:
   * Deployment Catalog
-  * [Preparing terraform scripts for automated deployment](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
-  * Prepare initial terraform metadata (work with U-CS injection tools)
   * [Common Entry Points for Deployment](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md)
-  * [Push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#push-button-deployments-via-github-actions)
-* [Smoke Test](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#smoke-testing) <br/> Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
+
+### [Smoke Test](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#smoke-testing)
+Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
   * [Common entry point for smoke tests](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#common-entry-points-1)
   * Kickoff smoke tests
   * Initiate rollback in case of failure
-* Management and Monitoring <br/> How to keep track of your costs and resources within Unity CS.
+
+### Management and Monitoring
+How to keep track of your costs and resources within Unity CS.
   * Cost monitoring
   * Resource monitoring (aws tag based queries)
   * Logging (kubernetes, system logs, application monitoring)
-* Teardown <br/> Removing or rolling back your application within the Unity CS environment.
+
+### Teardown
+Removing or rolling back your application within the Unity CS environment.
   * Re-deploy previous version OR
   * Terraform destroy via push-button
