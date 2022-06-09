@@ -12,19 +12,20 @@ If you application requires authentication services please read the following se
 ## Application Integration
 
 ### Building
-Getting started with the common build system and containerization.
+#### Getting started with the common build system and containerization.
   * Dockerized builds with a common entry point
   * Kickoff build
   * Storing docker containers
 
 ### Unit Tests
-Unit(y) testing your application prior to acceptance and deployment with Unity CS
+#### Unit(y) testing your application prior to acceptance and deployment with Unity CS
   * Common entry point for unit tests
   * Kickoff unit tests
   * Dockerized environment for unit testing
   * Publishing test results
 
-### Publish <br/> Information relating to central repositories and sensitive information, secrets and other items that need keeping away from prying eyes.
+### Publish
+#### Information relating to central repositories and sensitive information, secrets and other items that need keeping away from prying eyes.
   * Storing sensitive credentials for publishing artifacts
   * Specifying a repository to house artifacts/containers
 
@@ -45,7 +46,7 @@ Other related documentation:
   * [Common Entry Points for Deployment](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md)
 
 ### [Smoke Test](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#smoke-testing)
-Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
+#### Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
   * [Common entry point for smoke tests](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#common-entry-points-1)
   * Kickoff smoke tests
   * Initiate rollback in case of failure
