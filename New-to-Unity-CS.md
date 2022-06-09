@@ -36,7 +36,7 @@ If, after working through this guide, you are still stuck, please create a [disc
   * Identify what components you need to deploy, and [create terraform scripts](https://github.com/unity-sds/unity-cs/wiki/Creating-Deployment-Terraform-Scripts) for them
   * [Create an initial terraform metadata file](https://github.com/unity-sds/unity-cs/wiki/Initial-Terraform-Metadata-Config-File), that identifies basic information about your deployment
   * Ensure that you have a proper [smoketest script](https://github.com/unity-sds/unity-cs-infra/blob/main/README_deploy.md#common-entry-points-1) set up
-  * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#push-button-deployments-via-github-actions).
+  * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/main/README_deploy.md#push-button-deployments-via-github-actions).
 
 **Behind the scenes, the Unity CS deployment framework will:**
   * merge your terraform scripts with other core "supporting" terraform scripts
