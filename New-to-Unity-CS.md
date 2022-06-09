@@ -34,6 +34,7 @@ If you application requires authentication services please read the following se
 <br/>**The main things that service areas need to do**, to integrate with the Unity CS deployment framework are as follows:
   * Identify what components you need to deploy, and [create terraform scripts](https://github.com/unity-sds/unity-cs/wiki/Creating-Deployment-Terraform-Scripts) for them
   * [Create an initial terraform metadata file](https://github.com/unity-sds/unity-cs/wiki/Initial-Terraform-Metadata-Config-File), that identifies basic information about your deployment
+  * Ensure that you have a proper smoketest script set up
   * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#push-button-deployments-via-github-actions).
 
 Behind the scenes, the Unity CS deployment framework will:
