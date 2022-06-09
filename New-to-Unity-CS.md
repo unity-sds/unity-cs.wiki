@@ -2,12 +2,7 @@ Understanding how Unity CS works can be a little overwhelming and knowing where 
 
 If, after working through this guide, you are still stuck, please create a [discussion topic](https://github.com/unity-sds/unity-cs/discussions) or email: unity<hyphen>cs<hyphen>dev@jpl<dot>nasa<dot>gov
 
-# Security
-If you application requires authentication services please read the following section as they contain import information about the operation of security services within the Unity platform
-* Authorization and Authentication
-  * [Security Guidelines](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Guidelines)
-  * [API Authentication](https://github.com/unity-sds/unity-cs-security/tree/main/code_samples/hysds_mozart_mock_consumer)
-  * [UI Authentication](https://github.com/unity-sds/unity-cs-security/tree/main/code_samples/hysds_ui_with_auth)
+<hr/>
 
 # Application Integration
 
@@ -74,3 +69,13 @@ If you application requires authentication services please read the following se
 #### Removing or rolling back your application within the Unity CS environment.
   * Re-deploy previous version OR
   * Terraform destroy via push-button
+
+<hr/>
+
+# Security
+If you application requires authentication services please read the following section as they contain import information about the operation of security services within the Unity platform
+* Authorization and Authentication
+  * [Security Guidelines](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Guidelines)
+  * [API Authentication](https://github.com/unity-sds/unity-cs-security/tree/main/code_samples/hysds_mozart_mock_consumer)
+  * [UI Authentication](https://github.com/unity-sds/unity-cs-security/tree/main/code_samples/hysds_ui_with_auth)
+
