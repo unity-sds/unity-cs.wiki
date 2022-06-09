@@ -35,7 +35,7 @@ If, after working through this guide, you are still stuck, please create a [disc
 <br/>**The main things that service areas need to do**, to integrate with the Unity CS deployment framework are as follows:
   * Identify what components you need to deploy, and [create terraform scripts](https://github.com/unity-sds/unity-cs/wiki/Creating-Deployment-Terraform-Scripts) for them
   * [Create an initial terraform metadata file](https://github.com/unity-sds/unity-cs/wiki/Initial-Terraform-Metadata-Config-File), that identifies basic information about your deployment
-  * Ensure that you have a proper [smoketest script](https://github.com/unity-sds/unity-cs-infra/blob/main/README.md#smoke-testing) set up
+  * Ensure that you have a proper [smoketest script](https://github.com/unity-sds/unity-cs-infra/blob/main/README_deploy.md#common-entry-points-1) set up
   * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#push-button-deployments-via-github-actions).
 
 **Behind the scenes, the Unity CS deployment framework will:**
@@ -51,7 +51,7 @@ If, after working through this guide, you are still stuck, please create a [disc
 
 ## [Smoke Test](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#smoke-testing)
 #### Testing your application once its deployed. Ensure that the endpoints are accessible and functioning as expected. Also, what to do if it all goes wrong.
-  * [Common entry point for smoke tests](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#common-entry-points-1)
+  * [Common entry point for smoke tests](https://github.com/unity-sds/unity-cs-infra/blob/main/README_deploy.md#common-entry-points-1)
   * Kickoff smoke tests
   * Initiate rollback in case of failure
 
