@@ -41,7 +41,7 @@ If, after working through this guide, you are still stuck, please create a [disc
 **Behind the scenes, the Unity CS deployment framework will:**
   * merge your terraform scripts with other core "supporting" terraform scripts
   * perform necessary [terraform transformations and required tagging](https://github.com/unity-sds/unity-cs/wiki/Terraform-Transformer-Component)
-  * deploy all resources (core supporting resources + your resources) to AWS.
+  * deploy all resources (core supporting resources + your resources) to AWS, using the merged/modified terraform scripts.
 
 **Other related documentation:**
   * Deployment Catalog
