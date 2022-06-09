@@ -45,4 +45,7 @@ COMING SOON:  Build Infrastructure Docs (TODO: POINT TO unity-cs-infra README)
 
  * [Querying Tagged Resources](https://github.com/unity-sds/unity-cs/wiki/Querying-Tagged-Resources)
 
+# Misc
+ * [Getting MCP Short-term Access Keys](https://github.com/unity-sds/unity-cs/wiki/Getting-MCP-Short-term-Access-Keys)
+
 
