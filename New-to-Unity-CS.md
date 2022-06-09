@@ -30,7 +30,7 @@ Unit(y) testing your application prior to acceptance and deployment with Unity C
 
 ### Deployment
 #### The Unity CS deployment framework can facilitate the deployment of Unity service area components to the cloud.
-<br/>The main things that you, as a service area, need to do to integrate with the Unity CS deployment framework are as follows:
+<br/>**The main things that service areas need to do**, to integrate with the Unity CS deployment framework are as follows:
   * Identify what components you need to deploy, and [create terraform scripts](https://github.com/unity-sds/unity-cs/wiki/Creating-Deployment-Terraform-Scripts) for them
   * Create an initial terraform metadata file, that identifies basic information about your deployment
   * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/smolensk_0.2_mcp/README_deploy.md#push-button-deployments-via-github-actions).
