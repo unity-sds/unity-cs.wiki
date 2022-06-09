@@ -1,7 +1,7 @@
 You will need to create your own [Terraform](https://www.terraform.io/) scripts, that will be leveraged by the Unity CS deployment framework.
 
 Your scripts will:
-* Need to reside in a `terraform-unity` directory.
+* Need to reside in a `terraform-unity` directory at the top-level of your GitHub repository.
   * [Example from U-SPS](https://github.com/unity-sds/unity-sps-prototype/tree/main/terraform-unity)
 * can reference Unity CS core/shared variables like `vpc_id`.
   * TODO: enumerate what these variables are, and what they can be used for.
