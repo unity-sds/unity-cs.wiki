@@ -34,7 +34,7 @@ If, after working through this guide, you are still stuck, please create a [disc
 #### The Unity CS deployment framework can facilitate the deployment of Unity service area components to the cloud.
 <br/>**The main things that service areas need to do**, to integrate with the Unity CS deployment framework are as follows:
   * Identify what components you need to deploy, and [create terraform scripts](https://github.com/unity-sds/unity-cs/wiki/Creating-Deployment-Terraform-Scripts) for them
-  * Make necessary changes to kubectl config files, and GitHub Actions YAML configuration
+  * Make necessary changes to kubectl config files
   * [Create an initial terraform metadata file](https://github.com/unity-sds/unity-cs/wiki/Initial-Terraform-Metadata-Config-File), that identifies basic information about your deployment
   * Ensure that you have a proper [smoketest script](https://github.com/unity-sds/unity-cs-infra/blob/main/README_deploy.md#common-entry-points-1) set up
   * Invoke the [push-button deployment via Github Actions](https://github.com/unity-sds/unity-cs-infra/blob/main/README_deploy.md#push-button-deployments-via-github-actions).
