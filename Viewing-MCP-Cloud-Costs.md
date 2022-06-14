@@ -16,6 +16,8 @@ The following instructions show how one can view MCP cloud costs.
 
 8. Click on `web access`
 
-9.  In the upper-right corner, drop-down your account name, and select "Billing Dashboard"
+9. Make sure you select the `US West (Oregon)` region from the drop-down at top of page.
 
-10. TODO: finish instructions
+10.  In the upper-right corner, drop-down your account name, and select "Billing Dashboard"
+
+11. TODO: finish instructions
