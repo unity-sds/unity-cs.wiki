@@ -69,7 +69,8 @@ If, after working through this guide, you are still stuck, please create a [disc
 ## Teardown
 #### Removing or rolling back your application within the Unity CS environment.
   * Re-deploy previous version OR
-  * Terraform destroy via push-button
+  * Terraform destroy via push-button OR
+  * [Manually destroying via terraform](https://github.com/unity-sds/unity-cs/wiki/Manually-Destroying-via-Terraform)
 
 <hr/>
 
