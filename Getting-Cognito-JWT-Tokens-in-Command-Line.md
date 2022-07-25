@@ -165,4 +165,7 @@ The both of above approaches will return a response similar the following respon
 }
 ```
 
+## Additional References
 
+How do I troubleshoot "Unable to verify secret hash for client <client-id>" errors from my Amazon Cognito user pools API?
+https://aws.amazon.com/premiumsupport/knowledge-center/cognito-unable-to-verify-secret-hash/ 
