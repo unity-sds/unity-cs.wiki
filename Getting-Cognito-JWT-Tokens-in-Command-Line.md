@@ -175,7 +175,7 @@ An error occurred (NotAuthorizedException) when calling the InitiateAuth operati
 
 To resolve this, please add SECRET_HASH also as one of the AuthParameters, in addition to the USERNAME and PASSWORD.
 
-The SECRET_HASH should be calculated as explained in the following page. 
+The SECRET_HASH can be calculated as explained in the following page. 
 https://aws.amazon.com/premiumsupport/knowledge-center/cognito-unable-to-verify-secret-hash/ 
 
 After that, you can use SECRET_HASH as shown in the following examples.
