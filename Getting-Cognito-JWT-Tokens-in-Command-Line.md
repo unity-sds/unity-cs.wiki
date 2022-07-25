@@ -165,7 +165,33 @@ The both of above approaches will return a response similar the following respon
 }
 ```
 
-## Additional References
+## Additional Notes
 
-How do I troubleshoot "Unable to verify secret hash for client <client-id>" errors from my Amazon Cognito user pools API?
+If you try to get a token for an App Client, which has a client secret, then you will see an error similar to the following error.
+
+```
+An error occurred (NotAuthorizedException) when calling the InitiateAuth operation: Client 12zc345vvxcv232678vcxv90 is configured for secret but secret was not received
+```
+
+To resolve this, please add SECRET_HASH also as one of the AuthParameters, in addition to the USERNAME and PASSWORD.
+
+The SECRET_HASH should be calculated as explained in the following page. 
 https://aws.amazon.com/premiumsupport/knowledge-center/cognito-unable-to-verify-secret-hash/ 
+
+After that, you can use SECRET_HASH as shown in the following examples.
+
+Example 1:
+
+```
+aws cognito-idp initiate-auth --region us-west-2 --auth-flow USER_PASSWORD_AUTH --client-id 12zc345vvxcv232678vcxv90 --auth-parameters USERNAME=user1,PASSWORD=Changeme528*,SECRET_HASH=Jnd8398hdjnjjsd//Ghjskkcdksd/r4=
+```
+
+Example 2: 
+
+```
+"AuthParameters" : {
+      "USERNAME" : "user1",
+      "PASSWORD" : "Changeme528*",
+      "SECRET_HASH" : "Jnd8398hdjnjjsd//Ghjskkcdksd/r4="
+   },
+```
