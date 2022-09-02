@@ -1,6 +1,6 @@
 This topic is also discussed in detailed in the following contents:
 * [Unity Security Authentication and Authorization - Party 2 Slide Deck](https://docs.google.com/presentation/d/1wNppS59cjFRivjkim6OdFNoTO-n0E2hGG66lvBw_EC8/edit#slide=id.g149160e0eee_2_42)
-* [Video Recording](https://jpl.webex.com/webappng/sites/jpl/recording/5b172d410abd103b9afa005056818699/playback)
+* [Unity Security Authentication and Authorization - Party 2 Video Recording](https://jpl.webex.com/webappng/sites/jpl/recording/5b172d410abd103b9afa005056818699/playback)
 
 ## Unity uses OAuth2 and OpenID Connect (OIDC)
 
