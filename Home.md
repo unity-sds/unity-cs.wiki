@@ -16,6 +16,8 @@ Welcome to the **Unity Common Services** wiki!
 
  * [Amazon Cognito Authentication with JupyterHub](https://github.com/unity-sds/unity-cs/wiki/Amazon-Cognito-Authentication-with-JupyterHub)
 
+ * [Getting Cognito JWT Tokens in Command Line](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line)
+
  * [Github Secrets](https://github.com/unity-sds/unity-cs/wiki/github-secrets)
 
  * [Terraform Cloud Variables](https://github.com/unity-sds/unity-cs/wiki/terraform-cloud-variables)
