@@ -33,10 +33,10 @@ jupyterhub --generate-config
 9. Add or modify the following configurations in `jupyterhub_config.py` file.
 ```
 
-c.JupyterHub.hub_bind_url = 'http://0.0.0.0:8081'
-c.JupyterHub.port = 80
-c.JupyterHub.spawner_class = 'dockerspawner.DockerSpawner'
-c.DockerSpawner.image = 'jupyterhub/singleuser:latest'
+# c.JupyterHub.hub_bind_url = 'http://0.0.0.0:8081'
+# c.JupyterHub.port = 80
+# c.JupyterHub.spawner_class = 'dockerspawner.DockerSpawner'
+# c.DockerSpawner.image = 'jupyterhub/singleuser:latest'
 
 
 from oauthenticator.generic import GenericOAuthenticator
