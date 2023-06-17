@@ -16,5 +16,7 @@ To create a Cognito User Group, at least following attributes are required. A Us
              Unity-ProjectB-App02-Test-ReadOnly
 
 
+* **Description**
+    * The group description must be 2048 characters or fewer.
 
 
