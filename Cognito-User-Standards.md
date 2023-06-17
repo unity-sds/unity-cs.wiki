@@ -1,6 +1,7 @@
-Cognito users can be created in a Cognito user pool. These users are used to obtain Cognito auth tokens. 
+Cognito Users can be created in a Cognito User pool. These Users are used to obtain Cognito auth tokens. 
 
-To create a Cognito user, at least following attributes are required.
+To create a Cognito User, at least following attributes are required. A User can be created in AWS Console ([Amazon Cognito] ->
+ [User pools] -> [unity-user-pool] -> Create user).
 
 * **Invitation message**
     * Make sure to select the option "Send an email invitation", so the user will receive an email to change the password.
