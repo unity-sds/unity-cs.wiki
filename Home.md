@@ -24,6 +24,8 @@ Welcome to the **Unity Common Services** wiki!
 
  * [Token Management](https://github.com/unity-sds/unity-cs/wiki/token-management)
 
+ * [Cognito User Standards](https://github.com/unity-sds/unity-cs/wiki/Cognito-User-Standards)
+
 # Building and Publishing Artifacts
  * [Build and Publish Infrasturcture](https://github.com/unity-sds/unity-cs/wiki/Build-and-Publish-Infrastructure)
 
