@@ -26,6 +26,8 @@ Welcome to the **Unity Common Services** wiki!
 
  * [Cognito User Standards](https://github.com/unity-sds/unity-cs/wiki/Cognito-User-Standards)
 
+ * [Cognito User Group Standard](https://github.com/unity-sds/unity-cs/wiki/Cognito-User-Group-Standards)
+
 # Building and Publishing Artifacts
  * [Build and Publish Infrasturcture](https://github.com/unity-sds/unity-cs/wiki/Build-and-Publish-Infrastructure)
 
