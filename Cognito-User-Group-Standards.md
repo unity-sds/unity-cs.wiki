@@ -11,7 +11,7 @@ To create a Cognito User Group, at least following attributes are required. A Us
     * Must follow the below naming convention (The words between hyphens such as ProjectName should be camel cased)
          
 
-            Unity-<ProjectName>-<ApplicationName>-<Venue>-<Role>
+             Unity-<ProjectName>-<ApplicationName>-<Venue>-<Role>
          
          E.g.: 
 
