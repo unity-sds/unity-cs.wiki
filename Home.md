@@ -1,3 +1,5 @@
+# NOTE: THE BELOW CONTENT MAY BE INCOMPLETE, AND WE ARE IN THE PROCESS OF MIGRATING ALL OF THIS CONTENT TO: https://unity-sds.gitbook.io/docs/developer-docs/common-services
+
 Welcome to the **Unity Common Services** wiki!
 # [If you are new to Unity CS](https://github.com/unity-sds/unity-cs/wiki/New-to-Unity-CS)
 
