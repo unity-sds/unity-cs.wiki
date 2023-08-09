@@ -7,7 +7,7 @@ To create a Cognito User, at least following attributes are required. A User can
     * Make sure to select the option "Send an email invitation", so the user will receive an email to change the password.
 
 * **User name**
-    * It is recommended to always use the JPL username for this. 
+    * It is recommended to always use the NASA Agency User ID for this. 
     * Must be unique within the user pool. 
     * Must be a UTF-8 string between 1 and 128 characters. 
     * After the user is created, the username can't be changed.
