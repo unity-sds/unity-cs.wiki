@@ -10,7 +10,7 @@ Welcome to the **Unity Common Services** wiki!
  * [Architecture](https://github.com/unity-sds/unity-cs/wiki/Architecture)
 
 # Security
- * See [Security documentation here](https://unity-sds.gitbook.io/docs/developer-docs/common-services/docs/users-guide/security)
+ * DOCUMENTATION MOVED HERE: [Security documentation here](https://unity-sds.gitbook.io/docs/developer-docs/common-services/docs/users-guide/security)
 
 # Building and Publishing Artifacts
  * [Build and Publish Infrasturcture](https://github.com/unity-sds/unity-cs/wiki/Build-and-Publish-Infrastructure)
