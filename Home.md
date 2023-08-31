@@ -10,25 +10,7 @@ Welcome to the **Unity Common Services** wiki!
  * [Architecture](https://github.com/unity-sds/unity-cs/wiki/Architecture)
 
 # Security
- * [Unity Security Use Cases](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Use-Cases)
-
- * [Unity Security Guidelines](https://github.com/unity-sds/unity-cs/wiki/Unity-Security-Guidelines)
-
- * [Unity Authorization Model](https://github.com/unity-sds/unity-cs/wiki/Unity-Authorization-Model)
-
- * [Amazon Cognito Authentication with JupyterHub](https://github.com/unity-sds/unity-cs/wiki/Amazon-Cognito-Authentication-with-JupyterHub)
-
- * [Getting Cognito JWT Tokens in Command Line](https://github.com/unity-sds/unity-cs/wiki/Getting-Cognito-JWT-Tokens-in-Command-Line)
-
- * [Github Secrets](https://github.com/unity-sds/unity-cs/wiki/github-secrets)
-
- * [Terraform Cloud Variables](https://github.com/unity-sds/unity-cs/wiki/terraform-cloud-variables)
-
- * [Token Management](https://github.com/unity-sds/unity-cs/wiki/token-management)
-
- * [Cognito User Standards](https://github.com/unity-sds/unity-cs/wiki/Cognito-User-Standards)
-
- * [Cognito User Group Standard](https://github.com/unity-sds/unity-cs/wiki/Cognito-User-Group-Standards)
+ * See [Security documentation here](https://unity-sds.gitbook.io/docs/developer-docs/common-services/docs/users-guide/security)
 
 # Building and Publishing Artifacts
  * [Build and Publish Infrasturcture](https://github.com/unity-sds/unity-cs/wiki/Build-and-Publish-Infrastructure)
