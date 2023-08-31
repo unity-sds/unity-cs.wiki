@@ -4,7 +4,7 @@ Welcome to the **Unity Common Services** wiki!
 # [If you are new to Unity CS](https://github.com/unity-sds/unity-cs/wiki/New-to-Unity-CS)
 
 # Getting Started
- * [Introduction](https://github.com/unity-sds/unity-cs/wiki/Introduction)
+ * DOCUMENTATION MOVED HERE: [Quick Start](https://unity-sds.gitbook.io/docs/developer-docs/common-services/quick-start)
 
 # About Unity Common Services
  * [Architecture](https://github.com/unity-sds/unity-cs/wiki/Architecture)
